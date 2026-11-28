@@ -1,10 +1,10 @@
 {
- "../Resume/Smith_Resume_Engineering.pdf": {
-  "web": "assets/site/smith-resume-engineering.pdf",
+ "../Resume/Carter_Smith_Resume.pdf": {
+  "web": "assets/site/carter-smith-resume.pdf",
   "kind": "file"
  },
- "../Resume/Smith_Resume_Engineering.png": {
-  "web": "assets/site/smith-resume-engineering.png",
+ "../Resume/Carter_Smith_Resume.png": {
+  "web": "assets/site/carter-smith-resume.png",
   "kind": "image",
   "w": 1236,
   "h": 1600
