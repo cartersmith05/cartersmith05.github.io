@@ -1,0 +1,51 @@
+{
+  "slug": "apple-watch-design-review",
+  "title": "Apple Watch Design Review",
+  "year": 2026,
+  "tagline": "Wearable product design review of the Apple Watch Series 6",
+  "lede": "A design review of the Apple Watch Series 6, 40 mm aluminum case.",
+  "cover": "../Apple Watch Design Review/slide-1.png",
+  "blocks": [
+    {
+      "type": "image",
+      "source": "../Apple Watch Design Review/slide-1.png",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "source": "../Apple Watch Design Review/slide-2.png",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "source": "../Apple Watch Design Review/slide-3.png",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "source": "../Apple Watch Design Review/slide-4.png",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "source": "../Apple Watch Design Review/slide-5.png",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "source": "../Apple Watch Design Review/slide-6.png",
+      "caption": ""
+    },
+    {
+      "type": "image",
+      "source": "../Apple Watch Design Review/slide-7.png",
+      "caption": ""
+    },
+    {
+      "type": "file",
+      "source": "../Apple Watch Design Review/Apple Watch Design Review.pdf",
+      "label": "Download the slides (PDF)"
+    }
+  ],
+  "order": 20
+}
