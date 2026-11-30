@@ -104,7 +104,7 @@ main p a:hover, .site-footer a:hover { text-decoration: underline; }
 .card-body p { color: var(--muted); font-size: 0.88rem; line-height: 1.45; }
 
 /* Project pages */
-.project { padding-top: 40px; }
+.project { max-width: 900px; margin: 0 auto; padding-top: 40px; }
 .crumb { margin-bottom: 24px; }
 .crumb a { color: var(--muted); font-size: 0.9rem; }
 .crumb a:hover { color: var(--accent); }
@@ -122,8 +122,11 @@ main p a:hover, .site-footer a:hover { text-decoration: underline; }
 .project p { margin-bottom: 16px; max-width: 68ch; }
 .project figure { margin: 32px 0; }
 .project figure img, .project figure video {
-  width: 100%;
+  width: auto;
   height: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  margin: 0 auto;
   border-radius: 10px;
   border: 1px solid var(--faint);
   display: block;
