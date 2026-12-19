@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Table — Carter Smith</title>
+<meta name="description" content="Senior capstone (ENGN 1931D, Design of Mechanical Assemblies) with a student team: a table with a hand-crank scissor lift for height and a draw-leaf top that grows from 1.0 to 1.3 m, about 30% more area. I led prototype creation, the tolerance analysis, and the table top FEA.">
+<link rel="stylesheet" href="../../style.css">
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="site-header">
+  <a class="wordmark" href="../../index.html">Carter Smith</a>
+  <nav>
+    <a href="../../work/index.html" class="active">Work</a>
+    <a href="../../resume/index.html">Resume</a>
+  </nav>
+</header>
+<main>
+<article class="project">
+<p class="crumb"><a href="../index.html">‹ All Projects</a></p>
+<h1>Multi-Table</h1>
+<p class="project-meta">🗓️ 2026</p>
+<p class="lede">Senior capstone (ENGN 1931D, Design of Mechanical Assemblies) with a student team: a table with a hand-crank scissor lift for height and a draw-leaf top that grows from 1.0 to 1.3 m, about 30% more area. I led prototype creation, the tolerance analysis, and the table top FEA.</p>
+<figure class="hero-figure"><img src="../../assets/multi-table/scissor-lift-extended.jpg" alt="Multi-Table" width="1200" height="1600"></figure>
+<h2>The Problem</h2>
+<p>Traditional tables can&#x27;t adapt to different spatial and functional needs. Our goal was a table with stable, smooth mechanisms to adjust both height and surface area, with minimal effort from the user.</p>
+<p>The requirements called for a 150–300 lb load capacity, a height range of 18–36 in, a hand crank with a failsafe and set screw, and a surface that grows from a 3 ft core to a 5 ft diameter. We scored five concepts for vertical motion and five for expansion against weighted criteria (load, space efficiency, cost, user-friendliness, safety, durability, aesthetics) and combined the top performers into a single design.</p>
+<figure><img src="../../assets/multi-table/scissor-lift-collapsed.jpg" alt="Scissor lift prototype, fully collapsed" width="1200" height="1600" loading="lazy"><figcaption>Scissor lift prototype, fully collapsed</figcaption></figure>
+<h2>The Scissor Lift</h2>
+<p>Height adjustment comes from two X-frames of 1x2 pine arms. Each arm has one fixed pivot and one pin that slides in a slotted rail. A hand crank turns a 1/4-20 threaded rod through a coupling nut in the drive block, pulling the bottom pins together to open the X and lift the top.</p>
+<p>Because the threads self-lock, the table holds its height when the crank is released, which meets the failsafe requirement. Set-screw collars on both sides of the end block keep the rod in place, and the 3D-printed PETG crank is the only non-wood part of the drive.</p>
+<figure><video src="../../assets/multi-table/scissor-lift-prototype.mp4" controls playsinline preload="metadata"></video><figcaption>Scissor lift prototype being cranked up</figcaption></figure>
+<figure><img src="../../assets/multi-table/scissor-lift-pivots.jpg" alt="Pivot hardware on the scissor arms" width="1200" height="1600" loading="lazy"><figcaption>Pivot hardware on the scissor arms</figcaption></figure>
+<figure><img src="../../assets/multi-table/scissor-lift-underside.jpg" alt="Underside of the lift, extended" width="1200" height="1600" loading="lazy"><figcaption>Underside of the lift, extended</figcaption></figure>
+<h2>The Draw-Leaf Table Top</h2>
+<p>The 1000 × 600 mm top rests on two crossbars spanning the long aprons of an oak frame. Two 150 mm leaves are stored under the ends of the top, and each hangs on two slides that pass through notches in the short aprons. Pulling a leaf out makes the notch edge ride up the slide&#x27;s ramp, which lifts the leaf about 20 mm (one plate thickness) until it sits level with the top. A stop slab under each slide hits the apron at the full 150 mm of travel, and two locking blocks pass through holes in the crossbars so the top stays located but can still lift.</p>
+<p>With both leaves drawn out the table is 1300 mm long, about 30% more area. The full-size top is a 21-piece oak assembly.</p>
+<h2>My Contribution — Prototyping</h2>
+<p>I led prototype creation, building the table top in three stages so each one could expose problems cheaply before the next. I also drew up an 11-sheet part drawing set (third angle, ±1/32 in) at a scale where 20 mm full size is 1/4 in, so the real parts could be cut from 1/4 in sheet.</p>
+<p>Prototype 1 was a 3D print that confirmed fit and function and showed the slides were the likely weak point. Prototype 2 was a 3/10-scale laser-cut masonite model, 21 parts made from 37 laser-cut pieces, with some parts built from stacked layers of 1/8 in. stock. Prototype 3 was a 1/3-scale plywood model, with outlines scored on the laser cutter and the parts cut out on the bandsaw, belt sander, and table saw. It was the closest to a real manufacturing process.</p>
+<figure><img src="../../assets/multi-table/proto1-3d-print-a.jpg" alt="Prototype 1 — 3D print confirming fit and function" width="1600" height="1200" loading="lazy"><figcaption>Prototype 1 — 3D print confirming fit and function</figcaption></figure>
+<figure><img src="../../assets/multi-table/proto2-masonite-underside.jpg" alt="Prototype 2 — laser-cut masonite model, underside showing the slides and locking blocks" width="1200" height="1600" loading="lazy"><figcaption>Prototype 2 — laser-cut masonite model, underside showing the slides and locking blocks</figcaption></figure>
+<figure><img src="../../assets/multi-table/final-tabletop-2.jpg" alt="Prototype 3 — final plywood table top, collapsed" width="1600" height="1200" loading="lazy"><figcaption>Prototype 3 — final plywood table top, collapsed</figcaption></figure>
+<figure><img src="../../assets/multi-table/final-tabletop-3.jpg" alt="Prototype 3 — final plywood table top with the leaves extended" width="1600" height="1200" loading="lazy"><figcaption>Prototype 3 — final plywood table top with the leaves extended</figcaption></figure>
+<figure><img src="../../assets/multi-table/final-tabletop-1.jpg" alt="Prototype 3 — underside showing the slides and locking block" width="1600" height="1200" loading="lazy"><figcaption>Prototype 3 — underside showing the slides and locking block</figcaption></figure>
+<figure><img src="../../assets/multi-table/fig-laser-sheets.png" alt="Part layout for the two laser-scored plywood sheets (dimensions in inches)" width="1275" height="1600" loading="lazy"><figcaption>Part layout for the two laser-scored plywood sheets (dimensions in inches)</figcaption></figure>
+<p>Moving to plywood meant redesigning for the material. Plywood is thinner than the sticks in the drawings, so each slide became two glued layers and the notches were widened to 1/2 in. Round crossbar holes with dowel pegs replaced the square holes and cube locking blocks, since round holes can be drilled, and I added two support strips under the slides so the slide tails can&#x27;t drop.</p>
+<p>Building in plywood taught us the most about manufacturability. The square crossbar and locking block should be circular to be easier to make, some small parts like the slider are hard to make with traditional woodworking and are better laser cut, and the finishing method needs thought to meet customer expectations. Our recommended next step is a half-scale table in 1/2 in. plywood to test the design and manufacturing methods at scale.</p>
+<h2>My Contribution — Tolerance Analysis</h2>
+<p>I ran stack-ups on both mechanisms, assuming ±0.5 mm for woodshop cutting. For the table top, a SolidWorks TolAnalyst study on the side clearance between a leaf slide and its notch in the short apron used a 30 mm slide and a 34 mm notch. The 2.0 mm nominal gap ranged from 1.50 to 2.50 mm worst case (1.61 to 2.35 mm RSS). The minimum gap stays positive, so the slide won&#x27;t bind. The slide width contributed 75% of the variation and the notch 25%, so the slides should be located with a spacing jig during assembly.</p>
+<p>TolAnalyst handles straight-line distances, so I did the scissor lift by hand. For one X-frame with arm length L and bottom pin spacing x, the height is H = √(L² − x²), so dH = (L/H) dL − (x/H) dx. With L = 21.47 in and ±0.02 in on arm length and pin spacing, the worst-case height error is ±0.028 in raised (H = 20.38 in) and ±0.089 in lowered (H = 9.18 in). The lift is about three times more sensitive when lowered because the arms sit at a shallow angle. Arm length dominates, so the pin holes should be drilled with a shared jig.</p>
+<p>I also noted what the studies leave out, including glue build-up, wood swelling from humidity, pivot clearance, and error in gluing the slide to the leaf, and recommended a QC plan for a production run.</p>
+<figure><img src="../../assets/multi-table/fig-slide-notch-stackup.png" alt="Cross-section of a leaf slide in its notch, the stack-up measured in TolAnalyst (mm)" width="1600" height="560" loading="lazy"><figcaption>Cross-section of a leaf slide in its notch, the stack-up measured in TolAnalyst (mm)</figcaption></figure>
+<figure><img src="../../assets/multi-table/tolerance-summary.png" alt="TolAnalyst result summary (nominal, worst case, RSS)" width="1600" height="783" loading="lazy"><figcaption>TolAnalyst result summary (nominal, worst case, RSS)</figcaption></figure>
+<figure><img src="../../assets/multi-table/fig-scissor-geometry.png" alt="Scissor lift geometry used for the height stack-up" width="1600" height="493" loading="lazy"><figcaption>Scissor lift geometry used for the height stack-up</figcaption></figure>
+<h2>My Contribution — Table Top FEA</h2>
+<p>I ran a static FEA study on the table top in SolidWorks Simulation. Using the results, I added fillets at stress concentrations so the top holds 400 lb with 4.6 mm of deflection, against a 300 lb requirement.</p>
+<figure><video src="../../assets/multi-table/deflectionanimation.mp4" controls playsinline preload="metadata"></video><figcaption>Deflection animation from the static FEA study</figcaption></figure>
+<h2>Team Analyses</h2>
+<p>Motion: SolidWorks&#x27; motion solver wouldn&#x27;t run on the full assembly, so the team simplified the lift to its core linkage and drove the block at 2.54 mm/s, equivalent to a 120 RPM crank on the 20 TPI screw. Assuming 80% joint efficiency and 30% screw efficiency, the required crank torque falls from about 120 N·mm to 25 N·mm as the linkage rises. That&#x27;s far below the 1,000–3,000 N·mm of turning a door knob, but the fine thread takes many turns to lift the table, so a future version should use a coarser lead.</p>
+<p>Manufacturing: the leaf slide was programmed for CNC milling in Fusion, with a facing pass, a two-pass rough contour, and a three-depth-pass finishing operation for the 3 mm fillet, and the full sequence was simulated.</p>
+<figure><img src="../../assets/multi-table/motortorqueplotzoomedin.png" alt="Motor torque required to drive the lift over time" width="1600" height="671" loading="lazy"><figcaption>Motor torque required to drive the lift over time</figcaption></figure>
+<figure><video src="../../assets/multi-table/animation.mp4" controls playsinline preload="metadata"></video><figcaption>Scissor lift assembly animation in SolidWorks</figcaption></figure>
+<figure><video src="../../assets/multi-table/slide-team1-autodesk-fusion-education-license-2026-12-06-19-29-18.mp4" controls playsinline preload="metadata"></video><figcaption>Fusion CAM simulation of the leaf slide</figcaption></figure>
+<nav class="prev-next"><a class="pn prev" href="../adidas-traction-pattern-testing/index.html">‹ adidas — Basketball Footwear Traction Pattern Testing</a><a class="pn next" href="../air-foil-design/index.html">Air Foil Design ›</a></nav>
+</article>
+</main>
+<footer class="site-footer">
+  <p>© 2026 Carter Smith</p>
+  <p>
+    <a href="mailto:carter_smith@brown.edu">carter_smith@brown.edu</a> ·
+    <a href="https://www.linkedin.com/in/carter-smith-56a5912a1" target="_blank" rel="noopener">LinkedIn</a>
+  </p>
+</footer>
+<div class="lightbox" id="lightbox" hidden><img alt=""></div>
+<script src="../../main.js"></script>
+</body>
+</html>

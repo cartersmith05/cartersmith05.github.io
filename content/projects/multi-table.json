@@ -1,0 +1,164 @@
+{
+  "slug": "multi-table",
+  "title": "Multi-Table",
+  "year": 2026,
+  "tagline": "Senior capstone: a draw-leaf table top on a hand-crank scissor lift",
+  "lede": "Senior capstone (ENGN 1931D, Design of Mechanical Assemblies) with a student team: a table with a hand-crank scissor lift for height and a draw-leaf top that grows from 1.0 to 1.3 m, about 30% more area. I led prototype creation, the tolerance analysis, and the table top FEA.",
+  "cover": "../Multi-Table/Web/scissor-lift-extended.jpg",
+  "blocks": [
+    {
+      "type": "text",
+      "heading": "The Problem",
+      "body": [
+        "Traditional tables can't adapt to different spatial and functional needs. Our goal was a table with stable, smooth mechanisms to adjust both height and surface area, with minimal effort from the user.",
+        "The requirements called for a 150–300 lb load capacity, a height range of 18–36 in, a hand crank with a failsafe and set screw, and a surface that grows from a 3 ft core to a 5 ft diameter. We scored five concepts for vertical motion and five for expansion against weighted criteria (load, space efficiency, cost, user-friendliness, safety, durability, aesthetics) and combined the top performers into a single design."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/scissor-lift-collapsed.jpg",
+      "caption": "Scissor lift prototype, fully collapsed"
+    },
+    {
+      "type": "text",
+      "heading": "The Scissor Lift",
+      "body": [
+        "Height adjustment comes from two X-frames of 1x2 pine arms. Each arm has one fixed pivot and one pin that slides in a slotted rail. A hand crank turns a 1/4-20 threaded rod through a coupling nut in the drive block, pulling the bottom pins together to open the X and lift the top.",
+        "Because the threads self-lock, the table holds its height when the crank is released, which meets the failsafe requirement. Set-screw collars on both sides of the end block keep the rod in place, and the 3D-printed PETG crank is the only non-wood part of the drive."
+      ]
+    },
+    {
+      "type": "video",
+      "source": "../Multi-Table/Final Submission/Prototypes/Scissor Lift Prototype.mov",
+      "caption": "Scissor lift prototype being cranked up"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/scissor-lift-pivots.jpg",
+      "caption": "Pivot hardware on the scissor arms"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/scissor-lift-underside.jpg",
+      "caption": "Underside of the lift, extended"
+    },
+    {
+      "type": "text",
+      "heading": "The Draw-Leaf Table Top",
+      "body": [
+        "The 1000 × 600 mm top rests on two crossbars spanning the long aprons of an oak frame. Two 150 mm leaves are stored under the ends of the top, and each hangs on two slides that pass through notches in the short aprons. Pulling a leaf out makes the notch edge ride up the slide's ramp, which lifts the leaf about 20 mm (one plate thickness) until it sits level with the top. A stop slab under each slide hits the apron at the full 150 mm of travel, and two locking blocks pass through holes in the crossbars so the top stays located but can still lift.",
+        "With both leaves drawn out the table is 1300 mm long, about 30% more area. The full-size top is a 21-piece oak assembly."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "My Contribution — Prototyping",
+      "body": [
+        "I led prototype creation, building the table top in three stages so each one could expose problems cheaply before the next. I also drew up an 11-sheet part drawing set (third angle, ±1/32 in) at a scale where 20 mm full size is 1/4 in, so the real parts could be cut from 1/4 in sheet.",
+        "Prototype 1 was a 3D print that confirmed fit and function and showed the slides were the likely weak point. Prototype 2 was a 3/10-scale laser-cut masonite model, 21 parts made from 37 laser-cut pieces, with some parts built from stacked layers of 1/8 in. stock. Prototype 3 was a 1/3-scale plywood model, with outlines scored on the laser cutter and the parts cut out on the bandsaw, belt sander, and table saw. It was the closest to a real manufacturing process."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/proto1-3d-print-a.jpg",
+      "caption": "Prototype 1 — 3D print confirming fit and function"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/proto2-masonite-underside.jpg",
+      "caption": "Prototype 2 — laser-cut masonite model, underside showing the slides and locking blocks"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/final-tabletop-2.jpg",
+      "caption": "Prototype 3 — final plywood table top, collapsed"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/final-tabletop-3.jpg",
+      "caption": "Prototype 3 — final plywood table top with the leaves extended"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/final-tabletop-1.jpg",
+      "caption": "Prototype 3 — underside showing the slides and locking block"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/fig-laser-sheets.png",
+      "caption": "Part layout for the two laser-scored plywood sheets (dimensions in inches)"
+    },
+    {
+      "type": "text",
+      "body": [
+        "Moving to plywood meant redesigning for the material. Plywood is thinner than the sticks in the drawings, so each slide became two glued layers and the notches were widened to 1/2 in. Round crossbar holes with dowel pegs replaced the square holes and cube locking blocks, since round holes can be drilled, and I added two support strips under the slides so the slide tails can't drop."
+      ]
+    },
+    {
+      "type": "text",
+      "body": [
+        "Building in plywood taught us the most about manufacturability. The square crossbar and locking block should be circular to be easier to make, some small parts like the slider are hard to make with traditional woodworking and are better laser cut, and the finishing method needs thought to meet customer expectations. Our recommended next step is a half-scale table in 1/2 in. plywood to test the design and manufacturing methods at scale."
+      ]
+    },
+    {
+      "type": "text",
+      "heading": "My Contribution — Tolerance Analysis",
+      "body": [
+        "I ran stack-ups on both mechanisms, assuming ±0.5 mm for woodshop cutting. For the table top, a SolidWorks TolAnalyst study on the side clearance between a leaf slide and its notch in the short apron used a 30 mm slide and a 34 mm notch. The 2.0 mm nominal gap ranged from 1.50 to 2.50 mm worst case (1.61 to 2.35 mm RSS). The minimum gap stays positive, so the slide won't bind. The slide width contributed 75% of the variation and the notch 25%, so the slides should be located with a spacing jig during assembly.",
+        "TolAnalyst handles straight-line distances, so I did the scissor lift by hand. For one X-frame with arm length L and bottom pin spacing x, the height is H = √(L² − x²), so dH = (L/H) dL − (x/H) dx. With L = 21.47 in and ±0.02 in on arm length and pin spacing, the worst-case height error is ±0.028 in raised (H = 20.38 in) and ±0.089 in lowered (H = 9.18 in). The lift is about three times more sensitive when lowered because the arms sit at a shallow angle. Arm length dominates, so the pin holes should be drilled with a shared jig.",
+        "I also noted what the studies leave out, including glue build-up, wood swelling from humidity, pivot clearance, and error in gluing the slide to the leaf, and recommended a QC plan for a production run."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/fig-slide-notch-stackup.png",
+      "caption": "Cross-section of a leaf slide in its notch, the stack-up measured in TolAnalyst (mm)"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/tolerance-summary.png",
+      "caption": "TolAnalyst result summary (nominal, worst case, RSS)"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/fig-scissor-geometry.png",
+      "caption": "Scissor lift geometry used for the height stack-up"
+    },
+    {
+      "type": "text",
+      "heading": "My Contribution — Table Top FEA",
+      "body": [
+        "I ran a static FEA study on the table top in SolidWorks Simulation. Using the results, I added fillets at stress concentrations so the top holds 400 lb with 4.6 mm of deflection, against a 300 lb requirement."
+      ]
+    },
+    {
+      "type": "video",
+      "source": "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4",
+      "caption": "Deflection animation from the static FEA study"
+    },
+    {
+      "type": "text",
+      "heading": "Team Analyses",
+      "body": [
+        "Motion: SolidWorks' motion solver wouldn't run on the full assembly, so the team simplified the lift to its core linkage and drove the block at 2.54 mm/s, equivalent to a 120 RPM crank on the 20 TPI screw. Assuming 80% joint efficiency and 30% screw efficiency, the required crank torque falls from about 120 N·mm to 25 N·mm as the linkage rises. That's far below the 1,000–3,000 N·mm of turning a door knob, but the fine thread takes many turns to lift the table, so a future version should use a coarser lead.",
+        "Manufacturing: the leaf slide was programmed for CNC milling in Fusion, with a facing pass, a two-pass rough contour, and a three-depth-pass finishing operation for the 3 mm fillet, and the full sequence was simulated."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/MotorTorquePlotZoomedIn.png",
+      "caption": "Motor torque required to drive the lift over time"
+    },
+    {
+      "type": "video",
+      "source": "../Multi-Table/Final Submission/Motion Analysis/Animation.mp4",
+      "caption": "Scissor lift assembly animation in SolidWorks"
+    },
+    {
+      "type": "video",
+      "source": "../Multi-Table/Final Submission/CAM/Slide (Team1) - Autodesk Fusion (Education License)  2026-12-06 19-29-18.mp4",
+      "caption": "Fusion CAM simulation of the leaf slide"
+    }
+  ],
+  "order": 0.5
+}

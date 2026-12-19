@@ -459,6 +459,106 @@
   "w": 1595,
   "h": 1600
  },
+ "../Multi-Table/Web/scissor-lift-extended.jpg": {
+  "web": "assets/multi-table/scissor-lift-extended.jpg",
+  "kind": "image",
+  "w": 1200,
+  "h": 1600
+ },
+ "../Multi-Table/Web/scissor-lift-collapsed.jpg": {
+  "web": "assets/multi-table/scissor-lift-collapsed.jpg",
+  "kind": "image",
+  "w": 1200,
+  "h": 1600
+ },
+ "../Multi-Table/Final Submission/Prototypes/Scissor Lift Prototype.mov": {
+  "web": "assets/multi-table/scissor-lift-prototype.mp4",
+  "kind": "video"
+ },
+ "../Multi-Table/Web/scissor-lift-pivots.jpg": {
+  "web": "assets/multi-table/scissor-lift-pivots.jpg",
+  "kind": "image",
+  "w": 1200,
+  "h": 1600
+ },
+ "../Multi-Table/Web/scissor-lift-underside.jpg": {
+  "web": "assets/multi-table/scissor-lift-underside.jpg",
+  "kind": "image",
+  "w": 1200,
+  "h": 1600
+ },
+ "../Multi-Table/Web/proto1-3d-print-a.jpg": {
+  "web": "assets/multi-table/proto1-3d-print-a.jpg",
+  "kind": "image",
+  "w": 1600,
+  "h": 1200
+ },
+ "../Multi-Table/Web/proto2-masonite-underside.jpg": {
+  "web": "assets/multi-table/proto2-masonite-underside.jpg",
+  "kind": "image",
+  "w": 1200,
+  "h": 1600
+ },
+ "../Multi-Table/Web/final-tabletop-2.jpg": {
+  "web": "assets/multi-table/final-tabletop-2.jpg",
+  "kind": "image",
+  "w": 1600,
+  "h": 1200
+ },
+ "../Multi-Table/Web/final-tabletop-3.jpg": {
+  "web": "assets/multi-table/final-tabletop-3.jpg",
+  "kind": "image",
+  "w": 1600,
+  "h": 1200
+ },
+ "../Multi-Table/Web/final-tabletop-1.jpg": {
+  "web": "assets/multi-table/final-tabletop-1.jpg",
+  "kind": "image",
+  "w": 1600,
+  "h": 1200
+ },
+ "../Multi-Table/Web/fig-laser-sheets.png": {
+  "web": "assets/multi-table/fig-laser-sheets.png",
+  "kind": "image",
+  "w": 1275,
+  "h": 1600
+ },
+ "../Multi-Table/Web/fig-slide-notch-stackup.png": {
+  "web": "assets/multi-table/fig-slide-notch-stackup.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 560
+ },
+ "../Multi-Table/Web/tolerance-summary.png": {
+  "web": "assets/multi-table/tolerance-summary.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 783
+ },
+ "../Multi-Table/Web/fig-scissor-geometry.png": {
+  "web": "assets/multi-table/fig-scissor-geometry.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 493
+ },
+ "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4": {
+  "web": "assets/multi-table/deflectionanimation.mp4",
+  "kind": "video"
+ },
+ "../Multi-Table/Web/MotorTorquePlotZoomedIn.png": {
+  "web": "assets/multi-table/motortorqueplotzoomedin.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 671
+ },
+ "../Multi-Table/Final Submission/Motion Analysis/Animation.mp4": {
+  "web": "assets/multi-table/animation.mp4",
+  "kind": "video"
+ },
+ "../Multi-Table/Final Submission/CAM/Slide (Team1) - Autodesk Fusion (Education License)  2026-12-06 19-29-18.mp4": {
+  "web": "assets/multi-table/slide-team1-autodesk-fusion-education-license-2026-12-06-19-29-18.mp4",
+  "kind": "video"
+ },
  "../Nereus/Cover Photo/Screenshot 2026-02-20 at 5.30.14\u202fPM.png": {
   "web": "assets/nereus-systems/screenshot-2026-02-20-at-5-30-14-pm.png",
   "kind": "image",
