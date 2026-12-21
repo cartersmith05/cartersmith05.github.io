@@ -52,6 +52,43 @@
     },
     {
       "type": "text",
+      "heading": "Engineering Drawings",
+      "body": [
+        "The SolidWorks model was documented with a drawing package for both subassemblies, including configurations, assembly details, bills of materials, and part drawings."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/dwg-tabletop-configurations.png",
+      "caption": "Table top drawing — collapsed and extended configurations"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/dwg-tabletop-details.png",
+      "caption": "Table top drawing — assembly details"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/dwg-tabletop-bom.png",
+      "caption": "Table top drawing — exploded view and bill of materials"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/dwg-slide.png",
+      "caption": "Leaf slide part drawing"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/dwg-scissor-details.png",
+      "caption": "Scissor lift base drawing — assembly details"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/dwg-scissor-bom.png",
+      "caption": "Scissor lift base drawing — exploded view and bill of materials"
+    },
+    {
+      "type": "text",
       "heading": "My Contribution — Prototyping",
       "body": [
         "I led prototype creation, building the table top in three stages so each one could expose problems cheaply before the next. I also drew up an 11-sheet part drawing set (third angle, ±1/32 in) at a scale where 20 mm full size is 1/4 in, so the real parts could be cut from 1/4 in sheet.",
