@@ -128,13 +128,30 @@
       "type": "text",
       "heading": "My Contribution — Table Top FEA",
       "body": [
-        "I ran a static FEA study on the table top in SolidWorks Simulation. Using the results, I added fillets at stress concentrations so the top holds 400 lb with 4.6 mm of deflection, against a 300 lb requirement."
+        "I ran static FEA in SolidWorks Simulation on the two main load-carrying parts of the table top, modeled as oak (E = 11 GPa) with a high-quality solid mesh.",
+        "For the top plate, I modeled the full 1000 × 600 × 20 mm plate resting on the crossbars with a 490.5 N (about 110 lb) load along its center line, the worst case for bending. The maximum deflection was 0.48 mm and the peak tensile stress was 1.87 MPa, far below the 100 MPa strength used for oak, so the top is stiff and safe in bending."
       ]
     },
     {
-      "type": "video",
-      "source": "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4",
-      "caption": "Deflection animation from the static FEA study"
+      "type": "image",
+      "source": "../Multi-Table/Web/fea-plate-displacement.png",
+      "caption": "Top plate sag — displacement under a 490.5 N center load (deformation exaggerated 210×); max 0.48 mm"
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/fea-plate-stress.png",
+      "caption": "Top plate sag — first principal stress, peaking at 1.87 MPa along the center line"
+    },
+    {
+      "type": "text",
+      "body": [
+        "I then analyzed the slide, the part I'd flagged in the first prototype as the likely weak point. With a 49.05 N load on the slide, the peak stress was 7.2 MPa and the maximum deflection was 0.46 mm. The stress concentrates at the corner of the step, which is why the slide has a 3 mm fillet there."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Multi-Table/Web/fea-slide-stress.png",
+      "caption": "Slide stress — first principal stress concentrating at the step (deformation exaggerated 164×); peak 7.2 MPa"
     },
     {
       "type": "text",
@@ -148,6 +165,11 @@
       "type": "image",
       "source": "../Multi-Table/Web/MotorTorquePlotZoomedIn.png",
       "caption": "Motor torque required to drive the lift over time"
+    },
+    {
+      "type": "video",
+      "source": "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4",
+      "caption": "Team FEA of the full table assembly — deflection animation"
     },
     {
       "type": "video",

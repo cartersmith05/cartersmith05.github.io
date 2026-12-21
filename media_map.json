@@ -541,15 +541,33 @@
   "w": 1600,
   "h": 493
  },
- "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4": {
-  "web": "assets/multi-table/deflectionanimation.mp4",
-  "kind": "video"
+ "../Multi-Table/Web/fea-plate-displacement.png": {
+  "web": "assets/multi-table/fea-plate-displacement.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 825
+ },
+ "../Multi-Table/Web/fea-plate-stress.png": {
+  "web": "assets/multi-table/fea-plate-stress.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 825
+ },
+ "../Multi-Table/Web/fea-slide-stress.png": {
+  "web": "assets/multi-table/fea-slide-stress.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 825
  },
  "../Multi-Table/Web/MotorTorquePlotZoomedIn.png": {
   "web": "assets/multi-table/motortorqueplotzoomedin.png",
   "kind": "image",
   "w": 1600,
   "h": 671
+ },
+ "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4": {
+  "web": "assets/multi-table/deflectionanimation.mp4",
+  "kind": "video"
  },
  "../Multi-Table/Final Submission/Motion Analysis/Animation.mp4": {
   "web": "assets/multi-table/animation.mp4",
