@@ -491,19 +491,19 @@
   "web": "assets/multi-table/dwg-tabletop-configurations.png",
   "kind": "image",
   "w": 1600,
-  "h": 966
+  "h": 971
  },
  "../Multi-Table/Web/dwg-tabletop-details.png": {
   "web": "assets/multi-table/dwg-tabletop-details.png",
   "kind": "image",
   "w": 1600,
-  "h": 976
+  "h": 971
  },
  "../Multi-Table/Web/dwg-tabletop-bom.png": {
   "web": "assets/multi-table/dwg-tabletop-bom.png",
   "kind": "image",
   "w": 1600,
-  "h": 966
+  "h": 971
  },
  "../Multi-Table/Web/dwg-slide.png": {
   "web": "assets/multi-table/dwg-slide.png",
