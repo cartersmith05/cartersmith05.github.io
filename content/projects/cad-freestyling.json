@@ -2,14 +2,21 @@
   "slug": "cad-freestyling",
   "title": "CAD Freestyling",
   "year": 2026,
-  "tagline": "Freestyle CAD designs in Fusion 360 and SolidWorks",
-  "lede": "Practiced solo CAD work to improve Fusion 360 and SolidWorks skills.",
+  "tagline": "Freestyle CAD designs and a 30-day Fusion 360 course",
+  "lede": "Practiced solo CAD work and completed Product Design Online's 30-day course to improve my Fusion 360 skills.",
   "cover": "../Freestyle CAD (Fusion360 and SolidWorks)/Cover Photo/Screenshot 2026-07-13 at 4.07.04 PM.png",
   "blocks": [
     {
+      "type": "text",
+      "heading": "Freestyle Designs",
+      "body": [
+        "Designs I modeled on my own: a phone holder, drawer, stool, slide, table and jar."
+      ]
+    },
+    {
       "type": "image",
       "source": "../Freestyle CAD (Fusion360 and SolidWorks)/Project Photos/Screenshot 2026-01-03 at 2.13.18 PM.png",
-      "caption": "Design sketches"
+      "caption": "Freestyle designs"
     },
     {
       "type": "image",
@@ -25,6 +32,34 @@
       "type": "image",
       "source": "../Freestyle CAD (Fusion360 and SolidWorks)/Project Photos/Screenshot 2026-01-03 at 2.17.09 PM.png",
       "caption": "Stool + Jar"
+    },
+    {
+      "type": "text",
+      "heading": "Product Design Online Course",
+      "body": [
+        "Completed Product Design Online's 30-day Fusion 360 course (December 2025). Lessons covered:",
+        "Toy Block · Glass Bottle · Paper Clip · Lofted Bottle · Ice Cube Tray · Hex Nut · Bike Grip · Door Stopper · Light Bulb · iPhone Case · Dog Bowl · Auger · Components and Assemblies · Screwdriver · Painter's Tripod · Sketch Constraints · STL to Solid · Parameters and Joints · Hinges · One-Part Molds · Two-Part Molds · Assemblies with Joints · Sheet Metal Tools · Fan Blades with Surfaces · Mesh Files · T-Splines · Rendering · 2D Drawings · Animations"
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.15.05 PM.png",
+      "caption": "Course designs, part 1"
+    },
+    {
+      "type": "image",
+      "source": "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.16.52 PM.png",
+      "caption": "Course designs, part 2"
+    },
+    {
+      "type": "image",
+      "source": "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.19.43 PM.png",
+      "caption": "Course designs, part 3"
+    },
+    {
+      "type": "image",
+      "source": "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.21.50 PM.png",
+      "caption": "Course designs"
     }
   ],
   "order": 18
