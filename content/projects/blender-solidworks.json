@@ -13,9 +13,9 @@
     },
     {
       "type": "text",
-      "heading": "My Contribution — Motion Analysis",
+      "heading": "My Contribution — Blade Design and Motion Analysis",
       "body": [
-        "I created a motion study by adding a motor to the blender's driving gear. Starting with constant rotation at 100 rpm, I used SolidWorks' Results and Plots to chart the linear displacement of a blade face relative to the driving gear. I then switched the motor to oscillation — 90° displacement at 10 Hz — and generated the resulting motor torque plots."
+        "I led the blade design and the motion analysis. I created a motion study by adding a motor to the blender's driving gear. Starting with constant rotation at 100 rpm, I used SolidWorks' Results and Plots to chart the linear displacement of a blade face relative to the driving gear. I then switched the motor to oscillation — 90° displacement at 10 Hz — and generated the resulting motor torque plots."
       ]
     },
     {

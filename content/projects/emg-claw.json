@@ -17,7 +17,7 @@
       "type": "text",
       "heading": null,
       "body": [
-        "The servo design involved a servo box, fashioned to fit a 6-32 screw and #6 hex nut. There are left and right claws that open and close based on the movement of my bicep. Within the Arduino IDE, I watched the serial monitor output to see what EMG values were being output. The average when my arm was still was roughly 305, and approached 700 with hard bicep flexion."
+        "The servo design involved a servo box, fashioned to fit a 6-32 screw and #6 hex nut. There are left and right claws that open and close based on the movement of my forearm. Within the Arduino IDE, I watched the serial monitor output to see what EMG values were being output. The average when my arm was still was roughly 305, and approached 700 with hard bicep flexion."
       ]
     },
     {

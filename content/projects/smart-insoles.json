@@ -17,7 +17,7 @@
       "type": "text",
       "heading": "Solution",
       "body": [
-        "The idea I drafted was an insole with edge profiles that extend upward along the sides of the foot. The plan was to include 12 FlexiForce A201 pressure sensors on each insole. The sensors would be located at the hallux, the toes, the first, third, and fourth metatarsals, the midfoot, the medial and lateral heel, with an additional two sensors on each side of the foot to account for eversion and inversion ankle sprains. The sensors have a 9.53 mm diameter sensing area, and the plan was to calibrate each one with known masses and read it through a voltage divider into an Arduino."
+        "The idea I drafted was an insole with edge profiles that extend upward along the sides of the foot. The plan was to include 8 FlexiForce A201 pressure sensors on each insole: six across the bottom of the foot, and one on each side of the foot to account for eversion and inversion ankle sprains. The sensors have a 9.53 mm diameter sensing area, and the plan was to calibrate each one with known masses and read it through a voltage divider into an Arduino."
       ]
     },
     {
