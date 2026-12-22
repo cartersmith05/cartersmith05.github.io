@@ -27,7 +27,7 @@
     },
     {
       "type": "image",
-      "source": "../Air Foil Design/Project Graphs/drag-polar-naca-foils.png",
+      "source": "../Air Foil Design/Project Graphs/lift-to-drag-naca-foils.png",
       "caption": "Lift-to-drag ratio (CL/CD) vs. angle of attack of candidate NACA foils in XFLR5"
     },
     {

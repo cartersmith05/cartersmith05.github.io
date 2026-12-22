@@ -51,8 +51,8 @@
   "w": 1600,
   "h": 1380
  },
- "../Air Foil Design/Project Graphs/drag-polar-naca-foils.png": {
-  "web": "assets/air-foil-design/drag-polar-naca-foils.png",
+ "../Air Foil Design/Project Graphs/lift-to-drag-naca-foils.png": {
+  "web": "assets/air-foil-design/lift-to-drag-naca-foils.png",
   "kind": "image",
   "w": 1600,
   "h": 1260
@@ -161,17 +161,17 @@
   "w": 1600,
   "h": 1600
  },
- "../Mini Bar Construction/Project Photos/Screenshot 2026-01-03 at 1.52.49\u202fPM.png": {
-  "web": "assets/bar-construction/screenshot-2026-01-03-at-1-52-49-pm.png",
-  "kind": "image",
-  "w": 1600,
-  "h": 1586
- },
  "../Mini Bar Construction/Project Photos/Screenshot 2026-01-03 at 1.56.14\u202fPM.png": {
   "web": "assets/bar-construction/screenshot-2026-01-03-at-1-56-14-pm.png",
   "kind": "image",
   "w": 1600,
   "h": 1578
+ },
+ "../Mini Bar Construction/Project Photos/Screenshot 2026-01-03 at 1.52.49\u202fPM.png": {
+  "web": "assets/bar-construction/screenshot-2026-01-03-at-1-52-49-pm.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1586
  },
  "../Bee Race/Cover Photo/Screenshot 2026-01-03 at 1.49.31\u202fPM.png": {
   "web": "assets/bee-race/screenshot-2026-01-03-at-1-49-31-pm.png",
@@ -267,6 +267,30 @@
   "w": 1600,
   "h": 1600
  },
+ "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.15.05\u202fPM.png": {
+  "web": "assets/cad-freestyling/screenshot-2026-01-03-at-3-15-05-pm.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1567
+ },
+ "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.16.52\u202fPM.png": {
+  "web": "assets/cad-freestyling/screenshot-2026-01-03-at-3-16-52-pm.png",
+  "kind": "image",
+  "w": 1591,
+  "h": 1600
+ },
+ "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.19.43\u202fPM.png": {
+  "web": "assets/cad-freestyling/screenshot-2026-01-03-at-3-19-43-pm.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1576
+ },
+ "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.21.50\u202fPM.png": {
+  "web": "assets/cad-freestyling/screenshot-2026-01-03-at-3-21-50-pm.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 848
+ },
  "../Dark Ride Vehicle/Cover Photo/Screenshot 2026-01-02 at 11.29.47\u202fPM.png": {
   "web": "assets/dark-ride-vehicle/screenshot-2026-01-02-at-11-29-47-pm.png",
   "kind": "image",
@@ -355,12 +379,6 @@
   "w": 1600,
   "h": 1200
  },
- "../Fluid Particle Analysis Lab/Project Photos/PIVLab Header.png": {
-  "web": "assets/fluid-particle-analysis/pivlab-header.png",
-  "kind": "image",
-  "w": 1600,
-  "h": 800
- },
  "../Footwear Dev Course Tech Pack/Cover Photo/Screenshot 2026-07-14 at 2.39.21\u202fPM.png": {
   "web": "assets/footwear-tech-pack/screenshot-2026-07-14-at-2-39-21-pm.png",
   "kind": "image",
@@ -421,11 +439,11 @@
   "web": "assets/mass-projectile-launcher/optimizing-a-dynamically-tuned-projectile-launcher-design-project-1-google-docs.pdf",
   "kind": "file"
  },
- "../Meeting St/Cover Photo/Screenshot 2026-01-03 at 1.43.41\u202fPM.png": {
-  "web": "assets/meeting-street-toys/screenshot-2026-01-03-at-1-43-41-pm.png",
+ "../Meeting St/Project Photos/IMG_4691.HEIC": {
+  "web": "assets/meeting-street-toys/img-4691.jpg",
   "kind": "image",
   "w": 1600,
-  "h": 1577
+  "h": 1200
  },
  "../Meeting St/Project Photos/IMG_1461.JPG": {
   "web": "assets/meeting-street-toys/img-1461.jpg",
@@ -440,12 +458,6 @@
  "../Meeting St/Project Videos/IMG_5972.mov": {
   "web": "assets/meeting-street-toys/img-5972.mp4",
   "kind": "video"
- },
- "../Meeting St/Project Photos/IMG_4691.HEIC": {
-  "web": "assets/meeting-street-toys/img-4691.jpg",
-  "kind": "image",
-  "w": 1600,
-  "h": 1200
  },
  "../Meeting St/Project Photos/Screenshot 2026-01-03 at 1.45.28\u202fPM.png": {
   "web": "assets/meeting-street-toys/screenshot-2026-01-03-at-1-45-28-pm.png",
@@ -601,10 +613,6 @@
   "w": 1600,
   "h": 671
  },
- "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4": {
-  "web": "assets/multi-table/deflectionanimation.mp4",
-  "kind": "video"
- },
  "../Multi-Table/Final Submission/Motion Analysis/Animation.mp4": {
   "web": "assets/multi-table/animation.mp4",
   "kind": "video"
@@ -636,36 +644,6 @@
   "kind": "image",
   "w": 1600,
   "h": 1200
- },
- "../Product Design Online Course/Cover Photo/Screenshot 2026-07-13 at 4.05.02\u202fPM.png": {
-  "web": "assets/product-design-online-course/screenshot-2026-07-13-at-4-05-02-pm.png",
-  "kind": "image",
-  "w": 1600,
-  "h": 1013
- },
- "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.15.05\u202fPM.png": {
-  "web": "assets/product-design-online-course/screenshot-2026-01-03-at-3-15-05-pm.png",
-  "kind": "image",
-  "w": 1600,
-  "h": 1567
- },
- "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.16.52\u202fPM.png": {
-  "web": "assets/product-design-online-course/screenshot-2026-01-03-at-3-16-52-pm.png",
-  "kind": "image",
-  "w": 1591,
-  "h": 1600
- },
- "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.19.43\u202fPM.png": {
-  "web": "assets/product-design-online-course/screenshot-2026-01-03-at-3-19-43-pm.png",
-  "kind": "image",
-  "w": 1600,
-  "h": 1576
- },
- "../Product Design Online Course/Project Photos/Screenshot 2026-01-03 at 3.21.50\u202fPM.png": {
-  "web": "assets/product-design-online-course/screenshot-2026-01-03-at-3-21-50-pm.png",
-  "kind": "image",
-  "w": 1600,
-  "h": 848
  },
  "../Shuttle Cock Lab/Cover Photo/Screenshot 2026-01-03 at 2.44.37\u202fPM.png": {
   "web": "assets/shuttlecock-design/screenshot-2026-01-03-at-2-44-37-pm.png",
@@ -738,12 +716,6 @@
   "kind": "image",
   "w": 1600,
   "h": 1597
- },
- "../Smart Insoles/Project Photos/Screenshot 2026-01-05 at 2.45.43\u202fPM.png": {
-  "web": "assets/smart-insoles/screenshot-2026-01-05-at-2-45-43-pm.png",
-  "kind": "image",
-  "w": 1577,
-  "h": 1600
  },
  "../The Rock Goes Green Solar Panel Design Project/Cover Photo/Screenshot 2026-07-14 at 2.43.20\u202fPM.png": {
   "web": "assets/solar-panel-design/screenshot-2026-07-14-at-2-43-20-pm.png",
