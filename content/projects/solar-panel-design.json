@@ -10,14 +10,14 @@
       "type": "text",
       "heading": "Objective",
       "body": [
-        "The Rock's current 20 kW natural gas boiler runs at roughly 50% efficiency. Our goal was a solar thermal system that meets the library's ~87,600 kWh/year heating demand, cuts fossil fuel consumption, and pays for itself in a reasonable period."
+        "The Rock's current 20 kW natural gas boiler runs at roughly 50% efficiency. Our goal was a solar thermal system that replaces the boiler's ~87,600 kWh/year of heat output (10 kW × 8,760 h), cuts fossil fuel consumption, and pays for itself in a reasonable period."
       ]
     },
     {
       "type": "text",
       "heading": "Design",
       "body": [
-        "The final design uses 25 Apricus ETC-30 evacuated tube collectors in a five-by-five series-parallel configuration on the south-facing roof. A 50% propylene glycol–water loop carries heat through a 55 ft² heat exchanger into a 6,263 L storage tank feeding the building's heating system. Using the HDKR insolation model with Providence TMY3 weather data, we found the optimum collector tilt: 35°, capturing 1,581 kWh/m² per year."
+        "The final design uses 25 Apricus ETC-30 evacuated tube collectors (sized assuming a 20% solar capacity factor) in a five-by-five series-parallel configuration on the south-facing roof. A 50% propylene glycol–water loop carries heat through a 55 ft² heat exchanger into a 6,263 L storage tank feeding the building's heating system. Using the HDKR insolation model with Providence TMY3 weather data, we found the optimum collector tilt: 35°, capturing 1,581 kWh/m² per year, though anything from 30–40° is within 0.3%."
       ]
     },
     {
@@ -39,7 +39,7 @@
       "type": "text",
       "heading": "Economics & Impact",
       "body": [
-        "The system costs about $64,180 and saves roughly $9,985 per year in natural gas — a 6.4-year payback — while avoiding ~31.6 metric tons of CO₂ emissions annually. Safety measures include relief valves, an expansion tank, freeze protection, and a biodegradable, food-safe working fluid."
+        "The equipment costs about $64,180 and, assuming it fully replaces the boiler's gas use, saves roughly $9,985 per year in natural gas — a 6.4-year payback — while avoiding ~31.6 metric tons of CO₂ emissions annually. Safety measures include relief valves, an expansion tank, freeze protection, and a biodegradable, food-safe working fluid."
       ]
     },
     {

@@ -3,40 +3,40 @@
   "title": "Lab — Shuttlecock Design",
   "year": 2025,
   "tagline": "Redesigning shuttlecock feathers to model flight",
-  "lede": "Worked on a team to redesign the feathers of a shuttlecock in order to track its flight path when launched from an air cannon and compare it to that of a standard shuttlecock.",
+  "lede": "Worked on a team of four in ENGN 0810 (Fluid Mechanics) to redesign the feathers of a shuttlecock in order to track its flight path when launched from an air cannon and compare it to that of a standard shuttlecock.",
   "cover": "../Shuttle Cock Lab/Cover Photo/Screenshot 2026-01-03 at 2.44.37 PM.png",
   "blocks": [
     {
       "type": "text",
       "heading": null,
       "body": [
-        "This lab investigated the fluid mechanics governing the flight of a badminton shuttlecock. Due to its unique shape and high drag coefficient, a shuttlecock experiences significantly more drag than standard objects in ballistic trajectories, resulting in rapid deceleration and a steep, non-parabolic flight path. The aim of this experiment was to better understand and model this behavior by predicting the shuttlecock's trajectory and comparing those predictions with measured trajectories. Additionally, by creating a synthetic shuttlecock that mimics the trajectory of a traditional feathered shuttlecock, the drag coefficient of the synthetic design could be determined through experiment–model fitting."
+        "This lab investigated the fluid mechanics governing the flight of a badminton shuttlecock. Due to its unique shape and high drag coefficient, a shuttlecock experiences significantly more drag than standard objects in ballistic trajectories, resulting in rapid deceleration and a steep, non-parabolic flight path. The aim of this experiment was to better understand and model this behavior by predicting the shuttlecock's trajectory and comparing those predictions with measured trajectories. Additionally, by creating a synthetic shuttlecock designed to mimic the trajectory of a traditional feathered shuttlecock, the drag coefficient of the synthetic design could be determined through experiment–model fitting. Curve fitting gave a drag coefficient of 0.25 for the standard shuttlecock and 0.15 for ours, so our design flew farther with less drag and didn't fully match a real shuttlecock."
       ]
     },
     {
       "type": "image",
       "source": "../Shuttle Cock Lab/Cover Photo/Screenshot 2026-01-03 at 2.44.37 PM.png",
-      "caption": "Synthetic shuttlecock design"
+      "caption": "Our synthetic shuttlecock: toothpick \"feathers\" in the original head, wrapped in felt and taped"
     },
     {
       "type": "image",
       "source": "../Shuttle Cock Lab/Project Graphs/Screenshot 2026-01-04 at 10.45.06 PM.png",
-      "caption": "Trajectory 1"
+      "caption": "Our shuttlecock, 45°, 50 psi: measured vs. predicted trajectory at C_D = 0.15"
     },
     {
       "type": "image",
       "source": "../Shuttle Cock Lab/Project Graphs/Screenshot 2026-01-04 at 10.46.24 PM.png",
-      "caption": "Trajectory 2"
+      "caption": "Our shuttlecock, 55°, 50 psi: measured vs. predicted trajectory at C_D = 0.15"
     },
     {
       "type": "image",
       "source": "../Shuttle Cock Lab/Project Graphs/Screenshot 2026-01-04 at 10.47.32 PM.png",
-      "caption": "Trajectory 3"
+      "caption": "Our shuttlecock, 45°, 40 psi: measured vs. predicted trajectory at C_D = 0.15"
     },
     {
       "type": "image",
       "source": "../Shuttle Cock Lab/Project Photos/IMG_6056.HEIC",
-      "caption": "Air cannon used to launch the shuttlecocks"
+      "caption": "Air cannons used to launch the shuttlecocks (40–50 psi)"
     }
   ],
   "order": 21

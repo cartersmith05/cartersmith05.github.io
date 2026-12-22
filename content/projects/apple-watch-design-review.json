@@ -9,17 +9,17 @@
     {
       "type": "image",
       "source": "../Apple Watch Design Review/slide-1.png",
-      "caption": ""
+      "caption": "Product image: Apple"
     },
     {
       "type": "image",
       "source": "../Apple Watch Design Review/slide-2.png",
-      "caption": ""
+      "caption": "Diagrams: Apple"
     },
     {
       "type": "image",
       "source": "../Apple Watch Design Review/slide-3.png",
-      "caption": ""
+      "caption": "Correction to row 4: the Series 6 aluminum model uses Ion-X (strengthened) cover glass with a visible border around the display, not edge-to-edge glass."
     },
     {
       "type": "image",
@@ -39,7 +39,7 @@
     {
       "type": "image",
       "source": "../Apple Watch Design Review/slide-7.png",
-      "caption": ""
+      "caption": "Teardown photo: iFixit"
     },
     {
       "type": "file",

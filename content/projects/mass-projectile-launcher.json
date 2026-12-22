@@ -3,7 +3,7 @@
   "title": "Mass Projectile Launcher",
   "year": 2024,
   "tagline": "MATLAB-optimized three-mass, three-spring launcher",
-  "lede": "Worked in a group of two to use MATLAB to optimize a three-mass, three-spring projectile launcher.",
+  "lede": "Worked in a group of four to use MATLAB to optimize a three-mass, three-spring projectile launcher.",
   "cover": "../Mass Projectile Launcher/Cover Photo/IMG_0804.JPG",
   "blocks": [
     {
@@ -17,7 +17,7 @@
       "type": "text",
       "heading": null,
       "body": [
-        "Based on these results, we assembled and tested a launcher using available materials that most closely matched the calculated values. Finally, we implemented image processing code in combination with a high-speed camera to measure the projectile's velocity, which was found to be 40.7 ft/s."
+        "Based on these results, we assembled and tested a launcher using available materials that most closely matched the calculated values. Finally, we used the course-provided image tracking scripts in combination with a high-speed camera to measure the projectile's velocity, which was found to be 40.7 ft/s, within 5.8% of our predicted 43.2 ft/s."
       ]
     },
     {
@@ -28,27 +28,27 @@
     {
       "type": "image",
       "source": "../Mass Projectile Launcher/Cover Photo/IMG_0804.JPG",
-      "caption": "Projectile Launcher"
+      "caption": "With a teammate and our assembled launcher"
     },
     {
       "type": "image",
       "source": "../Mass Projectile Launcher/Project Photos/Screenshot 2026-01-03 at 1.34.50 PM.png",
-      "caption": "FBD Drawings + Equations"
+      "caption": "Free-body diagrams and equations of motion for the three masses"
     },
     {
       "type": "image",
       "source": "../Mass Projectile Launcher/Project Photos/Screenshot 2026-01-03 at 5.12.19 PM.png",
-      "caption": "High-speed camera velocity measurement"
+      "caption": "Assembled launcher before a drop test"
     },
     {
       "type": "image",
       "source": "../Mass Projectile Launcher/Project Photos/Screenshot 2026-01-03 at 5.13.22 PM.png",
-      "caption": "Optimized mass and spring configuration (MATLAB)"
+      "caption": "MATLAB optimum (left) vs. closest parts available on test day (right)"
     },
     {
       "type": "file",
       "source": "../Mass Projectile Launcher/Project Code/Optimizing a Dynamically Tuned Projectile Launcher - Design Project 1 - Google Docs.pdf",
-      "label": "Read the full design report (PDF)"
+      "label": "Download the MATLAB optimization code (PDF)"
     }
   ],
   "order": 19

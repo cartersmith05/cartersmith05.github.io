@@ -1,7 +1,7 @@
 {
   "slug": "vibration-isolation",
   "title": "Vibration Isolation System",
-  "year": 2023,
+  "year": 2024,
   "tagline": "Isolating a platform from shake-table vibrations",
   "lede": "For this project, my group was tasked with creating a device that could isolate a platform from the vibrations of a shake table. We first developed several design concepts, then unanimously decided to build the device using wood and tension springs.",
   "cover": "../Vibration Isolation System/Cover Photo/Screenshot 2026-01-03 at 1.31.53 PM.png",
@@ -16,17 +16,17 @@
     {
       "type": "image",
       "source": "../Vibration Isolation System/Project Photos/Screenshot 2026-01-03 at 1.28.55 PM.png",
-      "caption": "Scientific Drawings"
+      "caption": "Technical drawing from our report: wood frame, aluminum corner plates, four springs (k = 0.2), 5\"×5\" platform"
     },
     {
       "type": "image",
       "source": "../Vibration Isolation System/Cover Photo/Screenshot 2026-01-03 at 1.31.53 PM.png",
-      "caption": "Isolation Platform"
+      "caption": "Final build: platform hung on four extension springs from perforated-aluminum corner plates"
     },
     {
       "type": "image",
       "source": "../Vibration Isolation System/Project Graphs/Screenshot 2026-01-03 at 5.07.48 PM.png",
-      "caption": "Accelerometer Data 2.2Hz"
+      "caption": "Accelerometer readout from our shake-table test, with RMS amplitudes for accelerometers A and B"
     }
   ],
   "order": 15

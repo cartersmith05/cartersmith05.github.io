@@ -3,21 +3,21 @@
   "title": "EMG Claw",
   "year": 2025,
   "tagline": "Solo EMG Claw Project",
-  "lede": "Solo EMG Claw design project based on an assignment from Brown University Professor Marissa Gray. Worked with EMG sensors, Arduino, and servo motors to use EMG signals to control the claw.",
+  "lede": "Solo EMG Claw design project based on an ENGN 0030 assignment from Brown University Professor Marissa Gray. Worked with EMG sensors, Arduino, and servo motors to use EMG signals to control the claw.",
   "cover": "../EMG Claw Project/Cover Photo/IMG_0398.HEIC.png",
   "blocks": [
     {
       "type": "text",
       "heading": "Project Description",
       "body": [
-        "The EMG (Electromyography) sensor detects electrical activity produced by skeletal muscles. When the muscle contracts, the sensor captures the electrical signals and sends them to the Arduino, which processes these signals to control the movements of a servo motor connected to a claw. This setup enables the servo claw to open and close based on the muscle activity detected by the EMG sensor."
+        "The EMG (Electromyography) sensor detects electrical activity produced by skeletal muscles. When the muscle contracts, the sensor captures the electrical signals and sends them to the Arduino, which processes these signals to control the movements of a servo motor connected to a claw. This setup enables the servo claw to open and close based on the muscle activity detected by the EMG sensor. (Description from the ENGN 0030 EMG Claw project guide.)"
       ]
     },
     {
       "type": "text",
       "heading": null,
       "body": [
-        "The servo design involved a servo box, fashioned to fit a 6-32 screw and #6 hex nut. There is a left and a right claw, that closed and open based on the movement of my bicep. Within the Arduino IDE, I watched the serial monitor output to see what EMG values were being output. The average when my arm was still was roughly 305, and approached 700 with hard bicep flexion."
+        "The servo design involved a servo box, fashioned to fit a 6-32 screw and #6 hex nut. There are left and right claws that open and close based on the movement of my bicep. Within the Arduino IDE, I watched the serial monitor output to see what EMG values were being output. The average when my arm was still was roughly 305, and approached 700 with hard bicep flexion."
       ]
     },
     {
@@ -30,7 +30,7 @@
     {
       "type": "image",
       "source": "../EMG Claw Project/Project Photo/IMG_0394.HEIC.png",
-      "caption": "EMG test setup"
+      "caption": "EMG test setup — electrodes on the forearm"
     },
     {
       "type": "image",
@@ -40,17 +40,17 @@
     {
       "type": "image",
       "source": "../EMG Claw Project/Project Photo/Screenshot 2026-01-08 at 7.54.25 PM.png",
-      "caption": "Components, including 3D printed claw"
+      "caption": "Kit components, including an example 3D printed claw (photo from the ENGN 0030 project guide)"
     },
     {
       "type": "image",
       "source": "../EMG Claw Project/Project Photo/Screenshot 2026-01-08 at 7.55.47 PM.png",
-      "caption": "Servo claw assembly"
+      "caption": "Example servo claw design used for inspiration (photo from the ENGN 0030 project guide)"
     },
     {
       "type": "image",
       "source": "../EMG Claw Project/Project Photo/Screenshot 2026-01-08 at 7.56.57 PM.png",
-      "caption": "Wiring diagram"
+      "caption": "Wiring diagram (from the ENGN 0030 project guide)"
     },
     {
       "type": "image",
@@ -60,7 +60,7 @@
     {
       "type": "image",
       "source": "../EMG Claw Project/Project Code/Screenshot 2026-01-17 at 12.51.45 PM.png",
-      "caption": "Arduino test code"
+      "caption": "Arduino practice sketch in Tinkercad (push button and LED)"
     }
   ],
   "order": 9

@@ -11,20 +11,20 @@
       "heading": "The Problem",
       "body": [
         "Traditional tables can't adapt to different spatial and functional needs. Our goal was a table with stable, smooth mechanisms to adjust both height and surface area, with minimal effort from the user.",
-        "The requirements called for a 150–300 lb load capacity, a height range of 18–36 in, a hand crank with a failsafe and set screw, and a surface that grows from a 3 ft core to a 5 ft diameter. We scored five concepts for vertical motion and five for expansion against weighted criteria (load, space efficiency, cost, user-friendliness, safety, durability, aesthetics) and combined the top performers into a single design."
+        "The requirements called for a 150–300 lb load capacity, a height range of 18–36 in, a hand crank with a failsafe and set screw, and a surface that grows from a 3 ft core to a 5 ft diameter. We scored five concepts for vertical motion and five for expansion against weighted criteria (load, space efficiency, cost, user-friendliness, safety, durability, aesthetics). The screw-driven scissor lift won for height; for expansion we moved to a draw-leaf top, which kept the leaves stored under the top with no loose parts."
       ]
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/scissor-lift-collapsed.jpg",
-      "caption": "Scissor lift prototype, fully collapsed"
+      "caption": "Full model: plywood draw-leaf top on the scissor lift, collapsed"
     },
     {
       "type": "text",
       "heading": "The Scissor Lift",
       "body": [
         "Height adjustment comes from two X-frames of 1x2 pine arms. Each arm has one fixed pivot and one pin that slides in a slotted rail. A hand crank turns a 1/4-20 threaded rod through a coupling nut in the drive block, pulling the bottom pins together to open the X and lift the top.",
-        "Because the threads self-lock, the table holds its height when the crank is released, which meets the failsafe requirement. Set-screw collars on both sides of the end block keep the rod in place, and the 3D-printed PETG crank is the only non-wood part of the drive."
+        "Because the threads self-lock, the table holds its height when the crank is released, which meets the failsafe requirement. Set-screw collars on both sides of the end block keep the rod in place, and the crank is 3D printed in PETG."
       ]
     },
     {
@@ -40,7 +40,7 @@
     {
       "type": "image",
       "source": "../Multi-Table/Web/scissor-lift-underside.jpg",
-      "caption": "Underside of the lift, extended"
+      "caption": "Looking up at the table-top frame on the raised lift"
     },
     {
       "type": "text",
@@ -92,7 +92,7 @@
       "heading": "My Contribution — Prototyping",
       "body": [
         "I led prototype creation, building the table top in three stages so each one could expose problems cheaply before the next. I also drew up an 11-sheet part drawing set (third angle, ±1/32 in) at a scale where 20 mm full size is 1/4 in, so the real parts could be cut from 1/4 in sheet.",
-        "Prototype 1 was a 3D print that confirmed fit and function and showed the slides were the likely weak point. Prototype 2 was a 3/10-scale laser-cut masonite model, 21 parts made from 37 laser-cut pieces, with some parts built from stacked layers of 1/8 in. stock. Prototype 3 was a 1/3-scale plywood model, with outlines scored on the laser cutter and the parts cut out on the bandsaw, belt sander, and table saw. It was the closest to a real manufacturing process."
+        "Prototype 1 was a 3D print that confirmed fit and function and showed the slides were the likely weak point. Prototype 2 was a 3/10-scale laser-cut masonite model, 21 parts made from 37 laser-cut pieces, with some parts built from stacked layers of 1/8 in. stock. Prototype 3 was a 1/4 in plywood model cut out on the bandsaw, belt sander, and table saw. It was the closest to a real manufacturing process."
       ]
     },
     {
@@ -106,36 +106,36 @@
       "caption": "Prototype 2 — laser-cut masonite model, underside showing the slides and locking blocks"
     },
     {
+      "type": "text",
+      "body": [
+        "Building in plywood taught us the most about manufacturability. The square crossbar and locking block should be circular to be easier to make, some small parts like the slider are hard to make with traditional woodworking and are better laser cut, and the finishing method needs thought to meet customer expectations. Our recommended next step is a half-scale table in 1/2 in. plywood to test the design and manufacturing methods at scale."
+      ]
+    },
+    {
+      "type": "text",
+      "body": [
+        "I then fed those lessons into a refined 1/3-scale plywood model, with outlines scored on the laser cutter. Plywood is thinner than the sticks in the drawings, so each slide became two glued layers and the notches were widened to 1/2 in. Round crossbar holes with dowel pegs replaced the square holes and cube locking blocks, since round holes can be drilled, and I added two support strips under the slides so the slide tails can't drop."
+      ]
+    },
+    {
       "type": "image",
       "source": "../Multi-Table/Web/final-tabletop-2.jpg",
-      "caption": "Prototype 3 — final plywood table top, collapsed"
+      "caption": "Refined plywood model — table top, collapsed"
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/final-tabletop-3.jpg",
-      "caption": "Prototype 3 — final plywood table top with the leaves extended"
+      "caption": "Refined plywood model — table top with the leaves extended"
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/final-tabletop-1.jpg",
-      "caption": "Prototype 3 — underside showing the slides and locking block"
+      "caption": "Refined plywood model — underside showing the two-layer slides, support strips and dowel locking pegs"
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/fig-laser-sheets.png",
       "caption": "Part layout for the two laser-scored plywood sheets (dimensions in inches)"
-    },
-    {
-      "type": "text",
-      "body": [
-        "Moving to plywood meant redesigning for the material. Plywood is thinner than the sticks in the drawings, so each slide became two glued layers and the notches were widened to 1/2 in. Round crossbar holes with dowel pegs replaced the square holes and cube locking blocks, since round holes can be drilled, and I added two support strips under the slides so the slide tails can't drop."
-      ]
-    },
-    {
-      "type": "text",
-      "body": [
-        "Building in plywood taught us the most about manufacturability. The square crossbar and locking block should be circular to be easier to make, some small parts like the slider are hard to make with traditional woodworking and are better laser cut, and the finishing method needs thought to meet customer expectations. Our recommended next step is a half-scale table in 1/2 in. plywood to test the design and manufacturing methods at scale."
-      ]
     },
     {
       "type": "text",
@@ -182,13 +182,13 @@
     {
       "type": "text",
       "body": [
-        "I then analyzed the slide, the part I'd flagged in the first prototype as the likely weak point. With a 49.05 N load on the slide, the peak stress was 7.2 MPa and the maximum deflection was 0.46 mm. The stress concentrates at the corner of the step, which is why the slide has a 3 mm fillet there."
+        "I then analyzed the slide, the part I'd flagged in the first prototype as the likely weak point. With a 49.05 N load on the slide, the peak stress was 7.2 MPa and the maximum deflection was 0.46 mm. The stress concentrates at the corner of the step, so the FEA led us to add a 3 mm fillet there."
       ]
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/fea-slide-stress.png",
-      "caption": "Slide stress — first principal stress concentrating at the step (deformation exaggerated 164×); peak 7.2 MPa"
+      "caption": "Slide stress — first principal stress (deformation exaggerated 164×); peak 7.2 MPa at the step corner, not visible at this zoom"
     },
     {
       "type": "text",
@@ -201,12 +201,7 @@
     {
       "type": "image",
       "source": "../Multi-Table/Web/MotorTorquePlotZoomedIn.png",
-      "caption": "Motor torque required to drive the lift over time"
-    },
-    {
-      "type": "video",
-      "source": "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4",
-      "caption": "Team FEA of the full table assembly — deflection animation"
+      "caption": "Crank torque needed to raise the lift over time (spike at start is solver error)"
     },
     {
       "type": "video",

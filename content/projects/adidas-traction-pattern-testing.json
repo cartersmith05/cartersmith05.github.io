@@ -2,28 +2,28 @@
   "slug": "adidas-traction-pattern-testing",
   "title": "adidas — Basketball Footwear Traction Pattern Testing",
   "year": 2026,
-  "tagline": "Footwear development internship project: adapting and physically testing basketball outsole traction patterns",
-  "lede": "As a Footwear Development Intern on adidas's Basketball Footwear team, I ran an individual project studying how outsole tread pattern affects basketball traction performance. The work moved from CAD pattern adaptation through 3D-printed tooling to physical, pourable TPU prototypes for bio testing.",
+  "tagline": "Footwear development internship project: adapting basketball outsole traction patterns and casting prototypes for bio testing",
+  "lede": "As a Footwear Development Intern on adidas's Basketball Footwear team, I ran an individual project studying how outsole tread pattern affects basketball traction performance. The work moved from CAD pattern adaptation through 3D-printed tooling to physical, cast polyurethane prototypes made for bio testing.",
   "cover": "../Adidas Basketball Footwear Internship/Cover Photo/final-outsole-in-hand.jpg",
   "blocks": [
     {
       "type": "text",
       "heading": "The Project",
       "body": [
-        "Traction patterns have large implications for on court grip. I benchmarked a set of existing adidas basketball traction patterns against each other, then rebuilt each one to fit an adidas spezial so the patterns could be compared head-to-head in bio testing, isolating pattern as the single variable."
+        "Traction patterns have large implications for on-court grip. I reviewed adidas and competitor shoes with a strong traction history, picked six existing adidas traction patterns, then rebuilt each one to fit an adidas Spezial so the patterns could be compared head-to-head in bio testing, isolating pattern as the single variable."
       ]
     },
     {
       "type": "text",
       "heading": "CAD: Rhino & Grasshopper",
       "body": [
-        "Working from 2D outsole drawings, I used Rhino to trace closed curves for each traction pattern, then used Grasshopper — a visual programming add-on for Rhino — to wire together move, scale, and cage-edit operations. That let me take existing performance basketball traction patterns and reshape them to fit a common spezial outline, so every pattern could be tested on equal footing."
+        "Working from 2D outsole drawings, I used Rhino to trace closed curves for each traction pattern, then used Grasshopper — a visual programming add-on for Rhino — to wire together move, scale, and cage-edit operations. That let me take existing performance basketball traction patterns and reshape them to fit a common Spezial outline, so every pattern could be tested on equal footing."
       ]
     },
     {
       "type": "image",
       "source": "../Adidas Basketball Footwear Internship/Project Photos/traction-pattern-cad-render.png",
-      "caption": "Rhino spezial outline"
+      "caption": "Rhino Spezial outline"
     },
     {
       "type": "image",
@@ -34,25 +34,25 @@
       "type": "text",
       "heading": "From CAD to Mold",
       "body": [
-        "The 2D pattern curves were extended into 3D mold geometry in Rhino, then 3D printed as polyjet tooling, with one mold per traction pattern."
+        "The 2D pattern curves were extended into 3D mold geometry in Rhino, then 3D printed as PolyJet tooling, with one mold per traction pattern."
       ]
     },
     {
       "type": "image",
       "source": "../Adidas Basketball Footwear Internship/Project Photos/3d-printed-polyjet-molds.jpg",
-      "caption": "3D-printed polyjet molds for four candidate traction patterns"
+      "caption": "Four of the six 3D-printed PolyJet molds, each carrying a different traction pattern"
     },
     {
       "type": "text",
       "heading": "Pouring the Outsoles",
       "body": [
-        "To turn the molds into testable outsoles, I sanded down a reference sole to remove its original tread, then mixed and poured a two-part castable polyurethane into each mold, sealing and curing it before demolding. The result was a set of physical outsoles that each carried a different traction pattern on an otherwise identical sole, ready to hand off for wear and bio testing."
+        "To turn the molds into testable outsoles, I sanded down a reference sole to remove its original tread, then mixed and poured a two-part castable polyurethane (BJB CF-70AF) into each mold, sealing and curing it before demolding. The result was a set of physical outsoles that each carried a different traction pattern on an otherwise identical sole, ready to hand off for wear and bio testing."
       ]
     },
     {
       "type": "image",
       "source": "../Adidas Basketball Footwear Internship/Cover Photo/final-poured-outsole-vs-reference.jpg",
-      "caption": "Sanded spezial outsole vs. original"
+      "caption": "Sanded Spezial outsole vs. original"
     }
   ],
   "order": 1

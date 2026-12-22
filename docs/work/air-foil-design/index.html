@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Air Foil Design — Carter Smith</title>
-<meta name="description" content="Worked in a group of four to design, simulate, 3D print, and wind-tunnel test an airfoil optimized for the highest coefficient of lift at stall.">
+<meta name="description" content="Worked in a group of four to design, simulate, 3D print, and wind-tunnel test a wing chosen for high lift and a clear, visible stall.">
 <link rel="stylesheet" href="../../style.css">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 </head>
@@ -21,22 +21,24 @@
 <p class="crumb"><a href="../index.html">‹ All Projects</a></p>
 <h1>Air Foil Design</h1>
 <p class="project-meta">🗓️ 2026</p>
-<p class="lede">Worked in a group of four to design, simulate, 3D print, and wind-tunnel test an airfoil optimized for the highest coefficient of lift at stall.</p>
+<p class="lede">Worked in a group of four to design, simulate, 3D print, and wind-tunnel test a wing chosen for high lift and a clear, visible stall.</p>
 <figure class="hero-figure"><img src="../../assets/air-foil-design/original-airfoil-wind-tunnel.jpg" alt="Air Foil Design" width="1600" height="1200"></figure>
 <h2>Objective</h2>
 <p>The goal of this project was to evaluate how airfoil geometry influences aerodynamic performance and to design an improved airfoil configuration. We compared experimental wind tunnel data with computational simulations to better understand lift generation, drag forces, and stall behavior.</p>
 <h2>Design Process</h2>
-<p>Each group member selected candidate airfoil designs, tested them in XFLR5, and compared performance metrics. We looked for the highest peak coefficient of lift, reached as early as possible, with the longest stall plateau — so the stall would actually be visible in our experiment. The final wing design was based on the NACA 4415.</p>
+<p>Each group member selected candidate airfoil designs, tested them in XFLR5, and compared performance metrics. We looked for the highest peak coefficient of lift, reached as early as possible, with the longest stall plateau — so the stall would actually be visible in our experiment. The final wing design was based on the NACA 4415. It didn&#x27;t have the highest peak lift in XFLR5, but it held its lift almost flat from about 11° to 17°, giving us the best chance to see stall in the tunnel.</p>
 <figure><img src="../../assets/air-foil-design/naca-lift-coefficients-xflr5.png" alt="Coefficients of lift of candidate NACA foils in XFLR5" width="1600" height="1380" loading="lazy"><figcaption>Coefficients of lift of candidate NACA foils in XFLR5</figcaption></figure>
-<figure><img src="../../assets/air-foil-design/drag-polar-naca-foils.png" alt="Drag polar of candidate NACA foils" width="1600" height="1260" loading="lazy"><figcaption>Drag polar of candidate NACA foils</figcaption></figure>
-<figure><img src="../../assets/air-foil-design/cl-vs-cd-naca-foils.png" alt="Lift vs. drag coefficient of candidate NACA foils" width="1600" height="1259" loading="lazy"><figcaption>Lift vs. drag coefficient of candidate NACA foils</figcaption></figure>
+<figure><img src="../../assets/air-foil-design/drag-polar-naca-foils.png" alt="Lift-to-drag ratio (CL/CD) vs. angle of attack of candidate NACA foils in XFLR5" width="1600" height="1260" loading="lazy"><figcaption>Lift-to-drag ratio (CL/CD) vs. angle of attack of candidate NACA foils in XFLR5</figcaption></figure>
+<figure><img src="../../assets/air-foil-design/cl-vs-cd-naca-foils.png" alt="Drag polar (lift vs. drag coefficient) of candidate NACA foils in XFLR5" width="1600" height="1259" loading="lazy"><figcaption>Drag polar (lift vs. drag coefficient) of candidate NACA foils in XFLR5</figcaption></figure>
 <figure><img src="../../assets/air-foil-design/initial-wing-iteration.jpg" alt="Initial design iteration, 3D printed" width="1200" height="1600" loading="lazy"><figcaption>Initial design iteration, 3D printed</figcaption></figure>
 <h2>Wind Tunnel Results</h2>
-<p>XFLR5 predicted stall at a 17° angle of attack. In the wind tunnel, our wing&#x27;s lift kept climbing: the curve only began to plateau near 32°, with a lift coefficient of 1.23, and never showed a clean stall. The gap comes from finite wing effects — downwash and wingtip vortices reduce the effective angle of attack relative to the 2D simulation — and we also observed that simulation tools tended to overestimate lift and underestimate drag compared to experimental results.</p>
+<p>XFLR5 predicted stall at a 17° angle of attack. In the wind tunnel, our wing&#x27;s lift kept climbing all the way to our last test angle, 32°, with a lift coefficient of 1.23. The slope flattened after about 24°, but we never saw a clean stall. The gap comes from finite wing effects — downwash and wingtip vortices reduce the effective angle of attack relative to the 2D simulation — and we also observed that simulation tools tended to overestimate lift and underestimate drag compared to experimental results.</p>
 <figure><img src="../../assets/air-foil-design/cl-vs-alpha-experimental-vs-xflr5.png" alt="Coefficient of lift vs. angle of attack — experimental data vs. XFLR5 model" width="1600" height="1262" loading="lazy"><figcaption>Coefficient of lift vs. angle of attack — experimental data vs. XFLR5 model</figcaption></figure>
 <figure><img src="../../assets/air-foil-design/airfoil-cross-section.png" alt="Final wing profile" width="1594" height="1600" loading="lazy"><figcaption>Final wing profile</figcaption></figure>
 <h2>Key Findings</h2>
-<p>Increasing camber improves lift generation, and a rounded leading edge delays stall by reducing early flow separation. Based on the analysis, the team proposed transitioning from the original airfoil design to a NACA 63A-010 hydrofoil, which reduces thickness and produces a flatter pressure distribution, lowering drag and improving overall efficiency.</p>
+<p>Increasing camber improves lift generation, and a rounded leading edge delays stall by reducing early flow separation.</p>
+<h2>Follow-on Lab: Hydrofoil</h2>
+<p>In the next lab (Lab III), the same team applied these lessons to a separate marine hydrofoil problem, where the existing foil was a 15%-thick NACA 0015. For that application we recommended a NACA 63A-010 hydrofoil, which reduces thickness (15% to 10%) and produces a flatter pressure distribution, reducing pressure peaks and cavitation in water and lowering minimum drag. This recommendation was for the hydrofoil, not the NACA 4415 wing above.</p>
 <h2>Reflection</h2>
 <p>A different experimental setup would likely have led to a different design choice — we were constrained by the strain gauge thickness. Given another pass, we would put more emphasis on calibration and data collection, and print earlier to iterate more aggressively on the design: tapered wings, surface treatments, dimples, and winglets were all left on the table.</p>
 <p class="file-link"><a href="../../assets/air-foil-design/c1-lab-ii.pptx" download>Download the lab presentation (PowerPoint) ↓</a></p>

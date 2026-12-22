@@ -3,7 +3,7 @@
   "title": "Footwear Development Course — Tech Pack",
   "year": 2026,
   "tagline": "Reverse tech pack of the adidas X9000L4 running shoe",
-  "lede": "Completed FASH 912, a footwear product development course taught by industry veteran Elizabeth Brock-Jones, covering the path from design board to factory floor. For the final assignment, I built a complete reverse tech pack of the adidas X9000L4 running shoe.",
+  "lede": "Completed FASH 912, a footwear product development course taught by Elizabeth Brock-Jones, covering the path from design board to factory floor. For the final assignment, I built a complete reverse tech pack of the adidas X9000L4 running shoe.",
   "cover": "../Footwear Dev Course Tech Pack/Cover Photo/Screenshot 2026-07-14 at 2.39.21 PM.png",
   "blocks": [
     {
@@ -17,7 +17,7 @@
       "type": "text",
       "heading": "The Tech Pack",
       "body": [
-        "Working from a finished shoe, I reconstructed the tech pack a factory would need to build it: a design brief and mock factory summary email, color/component/material/construction callout CADs, tooling drawing, shell pattern and teardown, bill of materials, logo spec measurements, a budget breaking a $30 factory cost down to upper, tooling, and labor against the $150 retail price, and a seven-week, twelve-pair wear test plan across street, trail, treadmill, and court use."
+        "Working from a finished shoe, I reconstructed the tech pack a factory would need to build it: a design brief and mock factory summary email, color/component/material/construction callout CADs, tooling drawing, shell pattern and teardown, bill of materials, logo spec measurements, a budget splitting the $30 target FOB into upper ($12), tooling ($9), labor/overhead/profit ($7.50), and packaging ($1.50) against the $150 retail price, and a seven-week, twelve-pair wear test plan across street, trail, treadmill, and court use."
       ]
     },
     {
@@ -33,7 +33,7 @@
     {
       "type": "image",
       "source": "../Footwear Dev Course Tech Pack/Project Photos/Screenshot 2026-07-14 at 4.05.54 PM.png",
-      "caption": "Workback Calendar — brief handoff to 8/1 launch"
+      "caption": "Workback Calendar — 13-month plan from brief handoff (7/1/19) to launch (8/1/20)"
     },
     {
       "type": "file",

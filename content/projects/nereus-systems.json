@@ -2,7 +2,7 @@
   "slug": "nereus-systems",
   "title": "Nereus Systems",
   "year": 2026,
-  "tagline": "Undergraduate Researcher on the Nereus Systems team",
+  "tagline": "Undergraduate chassis lead on the Nereus Systems team (Feb–May 2026)",
   "lede": "Undergraduate chassis lead on the Nereus Systems team.",
   "cover": "../Nereus/Cover Photo/Screenshot 2026-02-20 at 5.30.14 PM.png",
   "blocks": [
@@ -10,14 +10,14 @@
       "type": "text",
       "heading": null,
       "body": [
-        "As part of the Nereus Systems team, I am the undergraduate chassis lead, working on coil fabrication, chassis preparation, preparing and populating custom PCBs, board wiring, installation, electrical testing and epoxy encapsulation.",
-        "More generally I also contribute to body fabrication and assembly, specifically related to the bulkhead, and custom payload assembly and integration."
+        "From February to May 2026, I was the undergraduate chassis lead on the Nereus Systems team, working on coil fabrication, chassis preparation, preparing and populating custom PCBs, board wiring, installation, electrical testing and epoxy encapsulation.",
+        "More generally I also contributed to body fabrication and assembly, specifically related to the bulkhead, and custom payload assembly and integration."
       ]
     },
     {
       "type": "image",
       "source": "../Nereus/Project Photos/IMG_0545.jpeg",
-      "caption": "Assembling vehicle"
+      "caption": "Assembled vehicle on the bench"
     },
     {
       "type": "image",
@@ -27,7 +27,7 @@
     {
       "type": "image",
       "source": "../Nereus/Cover Photo/Screenshot 2026-02-20 at 5.30.14 PM.png",
-      "caption": "Nereus vehicle"
+      "caption": "Nereus vehicle (image: Nereus Systems)"
     },
     {
       "type": "image",

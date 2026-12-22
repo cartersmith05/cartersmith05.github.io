@@ -3,7 +3,7 @@
   "title": "Bee Race",
   "year": 2024,
   "tagline": "A maze-race game built in Pyret",
-  "lede": "The Bee Race was a project completed using the Pyret programming language. It is a standard maze-race game in which a player controls a bee as it moves through the maze, collecting honey to regain health and racing to save a princess at the end.",
+  "lede": "The Bee Race was a partner project for an intro computer science course, completed using the Pyret programming language. It is a standard maze-race game in which a player controls a bee as it moves through the maze, collecting honey to refill stamina, avoiding bears and beehives that drain it, and racing to reach the queen at the end.",
   "cover": "../Bee Race/Cover Photo/Screenshot 2026-01-03 at 1.49.31 PM.png",
   "blocks": [
     {
@@ -15,14 +15,14 @@
       "type": "text",
       "heading": "Data Type Lessons",
       "body": [
-        "Initially, the data types we proposed were quite clunky. We defined many individual values within our data types, before realizing that we could have created additional data types to both clean up our structure and reduce the number of individual adjustments required when making changes. The revised data type solution also excluded constant values, such as the maze itself, which we had mistakenly included in the game state."
+        "Initially, the data types we proposed were quite clunky. We defined many individual values within our data types, before realizing that we could have created additional data types to both clean up our structure and reduce the number of individual adjustments required when making changes. The course's data type solution also excluded constant values, such as the maze itself, which we had mistakenly included in the game state."
       ]
     },
     {
       "type": "text",
       "heading": "Lessons Learned",
       "body": [
-        "Through this project, I learned the importance of clean and readable data organization. This was the largest project I had completed to date, and having clear, well-structured data type definitions made working through complex tasks much easier. It reinforced that when tackling a large project, thoughtful data organization early on plays a major role in long-term success."
+        "Through this project, I learned the importance of clean and readable data organization. This project was larger than our previous one, and having clear, well-structured data type definitions made working through complex tasks much easier. It reinforced that when tackling a large project, thoughtful data organization early on plays a major role in long-term success."
       ]
     },
     {
@@ -33,7 +33,7 @@
     {
       "type": "image",
       "source": "../Bee Race/Project Photos/Screenshot 2026-01-03 at 5.24.10 PM.png",
-      "caption": "Princess Widget"
+      "caption": "Queen Widget (goal)"
     },
     {
       "type": "image",

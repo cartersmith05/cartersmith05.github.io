@@ -3,40 +3,35 @@
   "title": "Lab — Fluid Particle Analysis",
   "year": 2025,
   "tagline": "Vortex rings via Particle Image Velocimetry",
-  "lede": "This lab investigated the behavior of vortex rings and illustrated their velocity and vorticity fields using the Particle Image Velocimetry (PIV) method.",
+  "lede": "This group lab for ENGN 0810 (Fluid Mechanics) investigated the behavior of vortex rings and illustrated their velocity and vorticity fields using the Particle Image Velocimetry (PIV) method.",
   "cover": "../Fluid Particle Analysis Lab/Cover Photo/Screenshot 2026-01-01 at 6.38.52 PM.png",
   "blocks": [
     {
       "type": "text",
       "heading": null,
       "body": [
-        "A vortex ring is a toroidal region of swirling fluid that moves through a still medium as a result of the self-induced velocity of its vorticity field. This phenomenon is commonly observed in flows such as smoke rings and wingtip vortices produced by aircraft, and it provides important insight into the principles governing unsteady and three-dimensional fluid dynamics."
+        "A vortex ring is a toroidal region of swirling fluid that moves through a still medium as a result of the self-induced velocity of its vorticity field. This phenomenon is commonly observed in flows such as smoke rings and wingtip vortices produced by aircraft, and it provides important insight into the principles governing unsteady and three-dimensional fluid dynamics. We tested stroke ratios of 1.99 and 5.34: the low stroke ratio ring stayed a single concentrated vortex, while the high stroke ratio ring left smaller vortices in its wake, consistent with Gharib et al.'s formation number of about 4."
       ]
     },
     {
       "type": "image",
       "source": "../Fluid Particle Analysis Lab/Cover Photo/Screenshot 2026-01-01 at 6.38.52 PM.png",
-      "caption": "Setup"
+      "caption": "Setup schematic from our lab report (based on the ENGN 0810 handout): solenoid valve, L-tube, laser sheet, and camera"
     },
     {
       "type": "image",
       "source": "../Fluid Particle Analysis Lab/Project Graphs/Screenshot 2026-01-03 at 2.25.31 PM.png",
-      "caption": "Magnitude"
+      "caption": "Vorticity field (PIVlab), stroke ratio 1.99"
     },
     {
       "type": "image",
       "source": "../Fluid Particle Analysis Lab/Project Graphs/Screenshot 2026-01-03 at 2.28.48 PM.png",
-      "caption": "Vorticity"
+      "caption": "Velocity magnitude field (PIVlab), stroke ratio 1.99"
     },
     {
       "type": "image",
       "source": "../Fluid Particle Analysis Lab/Project Photos/IMG_1738.heic",
-      "caption": "Vortex ring tank illuminated by the laser sheet"
-    },
-    {
-      "type": "image",
-      "source": "../Fluid Particle Analysis Lab/Project Photos/PIVLab Header.png",
-      "caption": "PIVLab"
+      "caption": "Aligning the laser sheet on the PIV tank (lights off to cut reflections)"
     }
   ],
   "order": 17
