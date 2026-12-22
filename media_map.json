@@ -675,11 +675,11 @@
   "w": 1600,
   "h": 1200
  },
- "../Smart Insoles/Cover Photo/insole-cad-base.png": {
-  "web": "assets/smart-insoles/insole-cad-base.png",
+ "../Smart Insoles/Cover Photo/smart-insole-8-sensor-views.png": {
+  "web": "assets/smart-insoles/smart-insole-8-sensor-views.png",
   "kind": "image",
   "w": 1600,
-  "h": 1600
+  "h": 1200
  },
  "../Smart Insoles/Project Photos/Screenshot 2026-01-05 at 2.52.29\u202fPM.png": {
   "web": "assets/smart-insoles/screenshot-2026-01-05-at-2-52-29-pm.png",
