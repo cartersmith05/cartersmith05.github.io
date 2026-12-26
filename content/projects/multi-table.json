@@ -3,7 +3,7 @@
   "title": "Multi-Table",
   "year": 2026,
   "tagline": "Senior capstone: a draw-leaf table top on a hand-crank scissor lift",
-  "lede": "Senior capstone (ENGN 1931D, Design of Mechanical Assemblies) with a student team: a table with a hand-crank scissor lift for height and a draw-leaf top that grows from 1.0 to 1.3 m, about 30% more area. I led prototype creation, the tolerance analysis, and the table top FEA.",
+  "lede": "Senior capstone (ENGN 1931D, Design of Mechanical Assemblies) with a student team: a table with a hand-crank scissor lift for height and a draw-leaf top that grows from 1.0 to 1.3 m, about 30% more area. The final version we built is a 1/3-scale model of the full-size table. I led prototype creation, the tolerance analysis, and the table top FEA.",
   "cover": "../Multi-Table/Web/scissor-lift-extended.jpg",
   "blocks": [
     {
@@ -17,7 +17,7 @@
     {
       "type": "image",
       "source": "../Multi-Table/Web/scissor-lift-collapsed.jpg",
-      "caption": "Full model: plywood draw-leaf top on the scissor lift, collapsed"
+      "caption": "Final 1/3-scale model: plywood draw-leaf top on the scissor lift, collapsed"
     },
     {
       "type": "text",
@@ -114,23 +114,23 @@
     {
       "type": "text",
       "body": [
-        "I then fed those lessons into a refined 1/3-scale plywood model, with outlines scored on the laser cutter. Plywood is thinner than the sticks in the drawings, so each slide became two glued layers and the notches were widened to 1/2 in. Round crossbar holes with dowel pegs replaced the square holes and cube locking blocks, since round holes can be drilled, and I added two support strips under the slides so the slide tails can't drop."
+        "I then fed those lessons into the final version, a refined plywood model built at 1/3 of full scale, with outlines scored on the laser cutter. Plywood is thinner than the sticks in the drawings, so each slide became two glued layers and the notches were widened to 1/2 in. Round crossbar holes with dowel pegs replaced the square holes and cube locking blocks, since round holes can be drilled, and I added two support strips under the slides so the slide tails can't drop."
       ]
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/final-tabletop-2.jpg",
-      "caption": "Refined plywood model — table top, collapsed"
+      "caption": "Final 1/3-scale plywood model — table top, collapsed"
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/final-tabletop-3.jpg",
-      "caption": "Refined plywood model — table top with the leaves extended"
+      "caption": "Final 1/3-scale plywood model — table top with the leaves extended"
     },
     {
       "type": "image",
       "source": "../Multi-Table/Web/final-tabletop-1.jpg",
-      "caption": "Refined plywood model — underside showing the two-layer slides, support strips and dowel locking pegs"
+      "caption": "Final 1/3-scale plywood model — underside showing the two-layer slides, support strips and dowel locking pegs"
     },
     {
       "type": "image",
