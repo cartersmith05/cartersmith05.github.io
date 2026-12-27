@@ -205,23 +205,53 @@
   "web": "assets/bee-race/game-f24.arr",
   "kind": "file"
  },
- "../Blender SolidWorks Project/Cover Photo/Screenshot 2026-07-14 at 2.30.54\u202fPM.png": {
-  "web": "assets/blender-solidworks/screenshot-2026-07-14-at-2-30-54-pm.png",
+ "../Blender SolidWorks Project/Project Photos/final-blender-front-right.png": {
+  "web": "assets/blender-solidworks/final-blender-front-right.png",
   "kind": "image",
-  "w": 1161,
+  "w": 1486,
   "h": 1600
  },
- "../Blender SolidWorks Project/Project Photos/Screenshot 2026-07-14 at 2.32.33\u202fPM.png": {
-  "web": "assets/blender-solidworks/screenshot-2026-07-14-at-2-32-33-pm.png",
+ "../Blender SolidWorks Project/Project Photos/final-blender-front-left.png": {
+  "web": "assets/blender-solidworks/final-blender-front-left.png",
   "kind": "image",
-  "w": 1418,
+  "w": 1167,
   "h": 1600
+ },
+ "../Blender SolidWorks Project/Project Photos/final-blender-base.png": {
+  "web": "assets/blender-solidworks/final-blender-base.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1451
+ },
+ "../Blender SolidWorks Project/Project Photos/drawing-blade.png": {
+  "web": "assets/blender-solidworks/drawing-blade.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1268
+ },
+ "../Blender SolidWorks Project/Project Photos/drawing-blade-assembly.png": {
+  "web": "assets/blender-solidworks/drawing-blade-assembly.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1089
+ },
+ "../Blender SolidWorks Project/Project Photos/drawing-blade-stem.png": {
+  "web": "assets/blender-solidworks/drawing-blade-stem.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1285
  },
  "../Blender SolidWorks Project/Project Photos/Motion Analysis Graphs.png": {
   "web": "assets/blender-solidworks/motion-analysis-graphs.png",
   "kind": "image",
   "w": 1529,
   "h": 1600
+ },
+ "../Blender SolidWorks Project/Project Photos/drawing-final-assembly.png": {
+  "web": "assets/blender-solidworks/drawing-final-assembly.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1241
  },
  "../Blender SolidWorks Project/Project Videos/Water Velocity Video.mp4": {
   "web": "assets/blender-solidworks/water-velocity-video.mp4",

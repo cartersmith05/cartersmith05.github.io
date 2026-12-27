@@ -3,19 +3,51 @@
   "title": "Blender + SolidWorks Project",
   "year": 2026,
   "tagline": "Modeling a full kitchen blender assembly in SolidWorks",
-  "lede": "Modeled a complete kitchen blender in SolidWorks with a team of six classmates for ENGN 1740 (Computer Aided Visualization and Design), then ran motion, structural, tolerance, fluid, and manufacturing studies on it.",
-  "cover": "../Blender SolidWorks Project/Cover Photo/Screenshot 2026-07-14 at 2.30.54 PM.png",
+  "lede": "Modeled a complete kitchen blender in SolidWorks with a team of six classmates for ENGN 1740 (Computer Aided Visualization and Design), then ran motion, structural, tolerance, fluid, and manufacturing studies on it. I designed the entire blade system and ran the motion analysis.",
+  "cover": "../Blender SolidWorks Project/Project Photos/final-blender-front-right.png",
   "blocks": [
     {
       "type": "image",
-      "source": "../Blender SolidWorks Project/Project Photos/Screenshot 2026-07-14 at 2.32.33 PM.png",
-      "caption": "Jar hidden — blade assembly seated on the drive coupling in the base"
+      "source": "../Blender SolidWorks Project/Project Photos/final-blender-front-right.png",
+      "caption": "Final blender assembly"
+    },
+    {
+      "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/final-blender-front-left.png",
+      "caption": "Final blender assembly — control panel side"
+    },
+    {
+      "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/final-blender-base.png",
+      "caption": "Motor base with the jar removed"
     },
     {
       "type": "text",
-      "heading": "My Contribution — Blade Design and Motion Analysis",
+      "heading": "My Contribution — Blade Design",
       "body": [
-        "I led the blade design and the motion analysis. I created a motion study by adding a motor to the blender's driving gear. Starting with constant rotation at 100 rpm, I used SolidWorks' Results and Plots to chart the linear displacement of a blade face relative to the driving gear. I then switched the motor to oscillation — 90° displacement at 10 Hz — and generated the resulting motor torque plots."
+        "I designed the whole blade system: the blade profile, the stem that carries the blades, and how they assemble. The design stacks curved aluminum blades at different heights along a central stem so they reach through the height of the jar. Each blade is 0.10 in thick with a 0.63 in root radius that wraps the 1.25 in diameter stem."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/drawing-blade.png",
+      "caption": "Blade part drawing (inches)"
+    },
+    {
+      "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/drawing-blade-assembly.png",
+      "caption": "Blade subassembly drawing with exploded view and bill of materials"
+    },
+    {
+      "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/drawing-blade-stem.png",
+      "caption": "Blade stem drawing with section and detail views (inches)"
+    },
+    {
+      "type": "text",
+      "heading": "My Contribution — Motion Analysis",
+      "body": [
+        "I created a motion study by adding a motor to the blender's driving gear. Starting with constant rotation at 100 rpm, I used SolidWorks' Results and Plots to chart the linear displacement of a blade face relative to the driving gear. I then switched the motor to oscillation — 90° displacement at 10 Hz — and generated the resulting motor torque plots."
       ]
     },
     {
@@ -31,6 +63,11 @@
         "Manufacturing: a CAM simulation machined the blade in a two-setup milling operation on 6061-T6 aluminum, combining Rough Mill, Contour, Area Clearance, and Z-Level cycles with a 0.25\" flat end mill for clearing and a 0.25\" ball nose for finishing.",
         "The full drawing package covers every part and assembly — base, driving gear, blade assembly, lids, handle, and bowl."
       ]
+    },
+    {
+      "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/drawing-final-assembly.png",
+      "caption": "Master assembly drawing with exploded view and bill of materials"
     },
     {
       "type": "video",
