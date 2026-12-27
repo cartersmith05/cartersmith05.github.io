@@ -223,6 +223,12 @@
   "w": 1600,
   "h": 1451
  },
+ "../Blender SolidWorks Project/Project Photos/Screenshot 2026-07-13 at 4.17.52\u202fPM.png": {
+  "web": "assets/blender-solidworks/screenshot-2026-07-13-at-4-17-52-pm.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1359
+ },
  "../Blender SolidWorks Project/Project Photos/drawing-blade.png": {
   "web": "assets/blender-solidworks/drawing-blade.png",
   "kind": "image",
@@ -256,12 +262,6 @@
  "../Blender SolidWorks Project/Project Videos/Water Velocity Video.mp4": {
   "web": "assets/blender-solidworks/water-velocity-video.mp4",
   "kind": "video"
- },
- "../Blender SolidWorks Project/Project Photos/Screenshot 2026-07-13 at 4.17.52\u202fPM.png": {
-  "web": "assets/blender-solidworks/screenshot-2026-07-13-at-4-17-52-pm.png",
-  "kind": "image",
-  "w": 1600,
-  "h": 1359
  },
  "../Blender SolidWorks Project/Project Photos/Screenshot 2026-07-14 at 2.35.36\u202fPM.png": {
   "web": "assets/blender-solidworks/screenshot-2026-07-14-at-2-35-36-pm.png",

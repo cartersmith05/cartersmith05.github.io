@@ -30,6 +30,11 @@
     },
     {
       "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/Screenshot 2026-07-13 at 4.17.52 PM.png",
+      "caption": "Blade and drive shaft assembly"
+    },
+    {
+      "type": "image",
       "source": "../Blender SolidWorks Project/Project Photos/drawing-blade.png",
       "caption": "Blade part drawing (inches)"
     },
@@ -73,11 +78,6 @@
       "type": "video",
       "source": "../Blender SolidWorks Project/Project Videos/Water Velocity Video.mp4",
       "caption": "SolidWorks Flow Simulation — X-velocity cut plot of water flowing past the blade assembly (solver iterations)"
-    },
-    {
-      "type": "image",
-      "source": "../Blender SolidWorks Project/Project Photos/Screenshot 2026-07-13 at 4.17.52 PM.png",
-      "caption": "Blade and drive shaft assembly"
     },
     {
       "type": "image",
