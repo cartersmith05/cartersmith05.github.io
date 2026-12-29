@@ -23,9 +23,10 @@
     },
     {
       "type": "text",
-      "heading": "My Contribution — Blade Design",
+      "heading": "My Contribution — Blade and Driving Gear Design",
       "body": [
-        "I designed the whole blade system: the blade profile, the stem that carries the blades, and how they assemble. The design stacks curved aluminum blades at different heights along a central stem so they reach through the height of the jar. Each blade is 0.10 in thick with a 0.63 in root radius that wraps the 1.25 in diameter stem."
+        "I designed the whole blade system: the blade profile, the stem that carries the blades, and how they assemble. The design stacks curved aluminum blades at different heights along a central stem so they reach through the height of the jar. Each blade is 0.10 in thick with a 0.63 in root radius that wraps the 1.25 in diameter stem.",
+        "I also designed the driving gear in the motor base. It has a 1.50 in diameter disc with six drive teeth on top and a 0.50 in shaft, 1.00 in long, below."
       ]
     },
     {
@@ -47,13 +48,6 @@
       "type": "image",
       "source": "../Blender SolidWorks Project/Project Photos/drawing-blade-stem.png",
       "caption": "Blade stem drawing with section and detail views (inches)"
-    },
-    {
-      "type": "text",
-      "heading": "My Contribution — Driving Gear",
-      "body": [
-        "I also designed the driving gear in the motor base. It has a 1.50 in diameter disc with six drive teeth on top and a 0.50 in shaft, 1.00 in long, below."
-      ]
     },
     {
       "type": "image",
