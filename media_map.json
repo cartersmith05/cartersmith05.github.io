@@ -247,6 +247,12 @@
   "w": 1600,
   "h": 1285
  },
+ "../Blender SolidWorks Project/Project Photos/drawing-driving-gear.png": {
+  "web": "assets/blender-solidworks/drawing-driving-gear.png",
+  "kind": "image",
+  "w": 1600,
+  "h": 1274
+ },
  "../Blender SolidWorks Project/Project Photos/Motion Analysis Graphs.png": {
   "web": "assets/blender-solidworks/motion-analysis-graphs.png",
   "kind": "image",

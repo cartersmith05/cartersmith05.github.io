@@ -3,7 +3,7 @@
   "title": "Blender + SolidWorks Project",
   "year": 2026,
   "tagline": "Modeling a full kitchen blender assembly in SolidWorks",
-  "lede": "Modeled a complete kitchen blender in SolidWorks with a team of six classmates for ENGN 1740 (Computer Aided Visualization and Design), then ran motion, structural, tolerance, fluid, and manufacturing studies on it. I designed the entire blade system and ran the motion analysis.",
+  "lede": "Modeled a complete kitchen blender in SolidWorks with a team of six classmates for ENGN 1740 (Computer Aided Visualization and Design), then ran motion, structural, tolerance, fluid, and manufacturing studies on it. I designed the entire blade system and the driving gear, and ran the motion analysis.",
   "cover": "../Blender SolidWorks Project/Project Photos/final-blender-front-right.png",
   "blocks": [
     {
@@ -47,6 +47,18 @@
       "type": "image",
       "source": "../Blender SolidWorks Project/Project Photos/drawing-blade-stem.png",
       "caption": "Blade stem drawing with section and detail views (inches)"
+    },
+    {
+      "type": "text",
+      "heading": "My Contribution — Driving Gear",
+      "body": [
+        "I also designed the driving gear in the motor base. It has a 1.50 in diameter disc with six drive teeth on top and a 0.50 in shaft, 1.00 in long, below."
+      ]
+    },
+    {
+      "type": "image",
+      "source": "../Blender SolidWorks Project/Project Photos/drawing-driving-gear.png",
+      "caption": "Driving gear drawing with section and detail views (inches)"
     },
     {
       "type": "text",
