@@ -253,11 +253,11 @@
   "w": 1600,
   "h": 1274
  },
- "../Blender SolidWorks Project/Project Photos/motion-analysis-graphs-redrawn.png": {
-  "web": "assets/blender-solidworks/motion-analysis-graphs-redrawn.png",
+ "../Blender SolidWorks Project/Project Photos/motion-analysis-graphs-original-hires.png": {
+  "web": "assets/blender-solidworks/motion-analysis-graphs-original-hires.png",
   "kind": "image",
-  "w": 1600,
-  "h": 1240
+  "w": 1524,
+  "h": 1600
  },
  "../Blender SolidWorks Project/Project Photos/drawing-final-assembly.png": {
   "web": "assets/blender-solidworks/drawing-final-assembly.png",

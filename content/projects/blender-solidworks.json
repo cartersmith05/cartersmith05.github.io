@@ -63,8 +63,8 @@
     },
     {
       "type": "image",
-      "source": "../Blender SolidWorks Project/Project Photos/motion-analysis-graphs-redrawn.png",
-      "caption": "Motion study — blade linear displacement at 50 rpm (top) and motor torque under 90°/10 Hz oscillation (bottom)"
+      "source": "../Blender SolidWorks Project/Project Photos/motion-analysis-graphs-original-hires.png",
+      "caption": "SolidWorks Motion results, plotted in Excel — blade linear displacement at 50 rpm (top) and motor torque under 90°/10 Hz oscillation (bottom)"
     },
     {
       "type": "text",
