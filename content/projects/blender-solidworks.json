@@ -58,13 +58,13 @@
       "type": "text",
       "heading": "My Contribution — Motion Analysis",
       "body": [
-        "I created a motion study by adding a motor to the blender's driving gear. Starting with constant rotation at 100 rpm, I used SolidWorks' Results and Plots to chart the linear displacement of a blade face relative to the driving gear. I then switched the motor to oscillation — 90° displacement at 10 Hz — and generated the resulting motor torque plots."
+        "I created a motion study by adding a motor to the blender's driving gear. Starting with constant rotation at 50 rpm, I used SolidWorks' Results and Plots to chart the linear displacement of a blade face relative to the driving gear. I then switched the motor to oscillation — 90° displacement at 10 Hz — and generated the resulting motor torque plots."
       ]
     },
     {
       "type": "image",
-      "source": "../Blender SolidWorks Project/Project Photos/Motion Analysis Graphs.png",
-      "caption": "Motion study — blade linear displacement at 100 rpm (top) and motor torque under 90°/10 Hz oscillation (bottom)"
+      "source": "../Blender SolidWorks Project/Project Photos/motion-analysis-graphs-redrawn.png",
+      "caption": "Motion study — blade linear displacement at 50 rpm (top) and motor torque under 90°/10 Hz oscillation (bottom)"
     },
     {
       "type": "text",
