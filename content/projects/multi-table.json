@@ -212,6 +212,11 @@
       "type": "video",
       "source": "../Multi-Table/Final Submission/CAM/Slide (Team1) - Autodesk Fusion (Education License)  2026-12-06 19-29-18.mp4",
       "caption": "Fusion CAM simulation of the leaf slide"
+    },
+    {
+      "type": "video",
+      "source": "../Multi-Table/Final Submission/FEA Analysis [Contains Animation]/DeflectionAnimation.mp4",
+      "caption": "Team FEA of the full table assembly — deflection animation"
     }
   ],
   "order": 0
