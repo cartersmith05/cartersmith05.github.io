@@ -29,7 +29,7 @@
     },
     {
       "type": "video",
-      "source": "../Multi-Table/Final Submission/Prototypes/Scissor Lift Prototype.mov",
+      "source": "../Multi-Table/Table Part 2/Fall v1/Final Submission/Prototypes/Scissor Lift Prototype.mov",
       "caption": "Scissor lift prototype being cranked up"
     },
     {
@@ -205,12 +205,12 @@
     },
     {
       "type": "video",
-      "source": "../Multi-Table/Final Submission/Motion Analysis/Animation.mp4",
+      "source": "../Multi-Table/Table Part 2/Fall v1/Final Submission/Motion Analysis/Animation.mp4",
       "caption": "Scissor lift assembly animation in SolidWorks"
     },
     {
       "type": "video",
-      "source": "../Multi-Table/Final Submission/CAM/Slide (Team1) - Autodesk Fusion (Education License)  2026-12-06 19-29-18.mp4",
+      "source": "../Multi-Table/Table Part 2/Fall v1/Final Submission/CAM/Slide (Team1) - Autodesk Fusion (Education License)  2026-12-06 19-29-18.mp4",
       "caption": "Fusion CAM simulation of the leaf slide"
     }
   ],

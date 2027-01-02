@@ -30,6 +30,7 @@
 <h2>The Scissor Lift</h2>
 <p>Height adjustment comes from two X-frames of 1x2 pine arms. Each arm has one fixed pivot and one pin that slides in a slotted rail. A hand crank turns a 1/4-20 threaded rod through a coupling nut in the drive block, pulling the bottom pins together to open the X and lift the top.</p>
 <p>Because the threads self-lock, the table holds its height when the crank is released, which meets the failsafe requirement. Set-screw collars on both sides of the end block keep the rod in place, and the crank is 3D printed in PETG.</p>
+<figure><video src="../../assets/multi-table/scissor-lift-prototype.mp4" controls playsinline preload="metadata"></video><figcaption>Scissor lift prototype being cranked up</figcaption></figure>
 <figure><img src="../../assets/multi-table/scissor-lift-pivots.jpg" alt="Pivot hardware on the scissor arms" width="1200" height="1600" loading="lazy"><figcaption>Pivot hardware on the scissor arms</figcaption></figure>
 <figure><img src="../../assets/multi-table/scissor-lift-underside.jpg" alt="Looking up at the table-top frame on the raised lift" width="1200" height="1600" loading="lazy"><figcaption>Looking up at the table-top frame on the raised lift</figcaption></figure>
 <h2>The Draw-Leaf Table Top</h2>
@@ -72,6 +73,8 @@
 <p>Motion: SolidWorks&#x27; motion solver wouldn&#x27;t run on the full assembly, so the team simplified the lift to its core linkage and drove the block at 2.54 mm/s, equivalent to a 120 RPM crank on the 20 TPI screw. Assuming 80% joint efficiency and 30% screw efficiency, the required crank torque falls from about 120 N·mm to 25 N·mm as the linkage rises. That&#x27;s far below the 1,000–3,000 N·mm of turning a door knob, but the fine thread takes many turns to lift the table, so a future version should use a coarser lead.</p>
 <p>Manufacturing: the leaf slide was programmed for CNC milling in Fusion, with a facing pass, a two-pass rough contour, and a three-depth-pass finishing operation for the 3 mm fillet, and the full sequence was simulated.</p>
 <figure><img src="../../assets/multi-table/motortorqueplotzoomedin.png" alt="Crank torque needed to raise the lift over time (spike at start is solver error)" width="1600" height="671" loading="lazy"><figcaption>Crank torque needed to raise the lift over time (spike at start is solver error)</figcaption></figure>
+<figure><video src="../../assets/multi-table/animation.mp4" controls playsinline preload="metadata"></video><figcaption>Scissor lift assembly animation in SolidWorks</figcaption></figure>
+<figure><video src="../../assets/multi-table/slide-team1-autodesk-fusion-education-license-2026-12-06-19-29-18.mp4" controls playsinline preload="metadata"></video><figcaption>Fusion CAM simulation of the leaf slide</figcaption></figure>
 <nav class="prev-next"><a class="pn next" href="../adidas-traction-pattern-testing/index.html">adidas Basketball Traction Analysis ›</a></nav>
 </article>
 </main>
