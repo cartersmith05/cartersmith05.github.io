@@ -525,10 +525,6 @@
   "w": 1200,
   "h": 1600
  },
- "../Multi-Table/Final Submission/Prototypes/Scissor Lift Prototype.mov": {
-  "web": "assets/multi-table/scissor-lift-prototype.mp4",
-  "kind": "video"
- },
  "../Multi-Table/Web/scissor-lift-pivots.jpg": {
   "web": "assets/multi-table/scissor-lift-pivots.jpg",
   "kind": "image",
@@ -565,17 +561,17 @@
   "w": 1600,
   "h": 971
  },
- "../Multi-Table/Web/dwg-scissor-details.png": {
-  "web": "assets/multi-table/dwg-scissor-details.png",
+ "../Multi-Table/Web/dwg-lift-configurations.png": {
+  "web": "assets/multi-table/dwg-lift-configurations.png",
   "kind": "image",
   "w": 1600,
-  "h": 1098
+  "h": 1037
  },
- "../Multi-Table/Web/dwg-scissor-bom.png": {
-  "web": "assets/multi-table/dwg-scissor-bom.png",
+ "../Multi-Table/Web/dwg-lift-bom.png": {
+  "web": "assets/multi-table/dwg-lift-bom.png",
   "kind": "image",
   "w": 1600,
-  "h": 1106
+  "h": 1035
  },
  "../Multi-Table/Web/proto1-3d-print-a.jpg": {
   "web": "assets/multi-table/proto1-3d-print-a.jpg",
@@ -654,14 +650,6 @@
   "kind": "image",
   "w": 1600,
   "h": 671
- },
- "../Multi-Table/Final Submission/Motion Analysis/Animation.mp4": {
-  "web": "assets/multi-table/animation.mp4",
-  "kind": "video"
- },
- "../Multi-Table/Final Submission/CAM/Slide (Team1) - Autodesk Fusion (Education License)  2026-12-06 19-29-18.mp4": {
-  "web": "assets/multi-table/slide-team1-autodesk-fusion-education-license-2026-12-06-19-29-18.mp4",
-  "kind": "video"
  },
  "../Nereus/Cover Photo/Screenshot 2026-02-20 at 5.30.14\u202fPM.png": {
   "web": "assets/nereus-systems/screenshot-2026-02-20-at-5-30-14-pm.png",

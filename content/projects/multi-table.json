@@ -79,13 +79,13 @@
     },
     {
       "type": "image",
-      "source": "../Multi-Table/Web/dwg-scissor-details.png",
-      "caption": "Scissor lift base drawing — assembly details"
+      "source": "../Multi-Table/Web/dwg-lift-configurations.png",
+      "caption": "Scissor lift drawing — raised and collapsed configurations with details"
     },
     {
       "type": "image",
-      "source": "../Multi-Table/Web/dwg-scissor-bom.png",
-      "caption": "Scissor lift base drawing — exploded view and bill of materials"
+      "source": "../Multi-Table/Web/dwg-lift-bom.png",
+      "caption": "Scissor lift drawing — exploded view and bill of materials"
     },
     {
       "type": "text",
